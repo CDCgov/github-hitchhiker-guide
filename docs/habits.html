@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build a feature and review it solo · DHQP GitHub Field Guide</title>
+<link rel="stylesheet" href="guide.css">
+</head>
+<body>
+<a class="skip" href="#reading">Skip to content</a>
+<header>
+<div class="wrap bar"><a class="brand" href="index.html"><span class="mark" aria-hidden="true">⑂</span> GitHub Field Guide</a>
+<nav aria-label="Guide"><a href="index.html#contents">Contents</a><a href="reference.html">Quick reference</a><a href="help.html">Help</a>
+</nav>
+</div>
+</header>
+<main class="wrap reader">
+<aside class="sidebar"><a href="index.html#contents">← All chapters</a>
+<nav aria-label="On this page">
+<h2>In this chapter</h2>
+<ul>
+<li><a href="#step-425">Week 5: Feature branch workflow (GitHub Desktop + VS Code)</a></li>
+<li><a href="#step-427">Option A (Recommended): GitHub Desktop workflow (Windows)</a></li>
+<li><a href="#step-435">Create a feature branch</a></li>
+<li><a href="#step-441">Edit the file</a></li>
+<li><a href="#step-444">Commit the change</a></li>
+<li><a href="#step-456">Open the PR</a></li>
+<li><a href="#step-477">Week 6: First pull request (solo)</a></li>
+<li><a href="#step-479">Create PR (GitHub Desktop)</a></li></ul>
+</nav>
+</aside>
+<article class="lesson" id="reading" tabindex="-1"><p class="kicker">Weeks 5–6</p>
+<h1>Build a feature and review it solo</h1>
+<details class="mobile-index">
+<summary>In this chapter</summary>
+<ul>
+<li><a href="#step-425">Week 5: Feature branch workflow (GitHub Desktop + VS Code)</a></li>
+<li><a href="#step-427">Option A (Recommended): GitHub Desktop workflow (Windows)</a></li>
+<li><a href="#step-435">Create a feature branch</a></li>
+<li><a href="#step-441">Edit the file</a></li>
+<li><a href="#step-444">Commit the change</a></li>
+<li><a href="#step-456">Open the PR</a></li>
+<li><a href="#step-477">Week 6: First pull request (solo)</a></li>
+<li><a href="#step-479">Create PR (GitHub Desktop)</a></li></ul>
+</details>
+<div class="body">
+<h2 id="step-425">Week 5: Feature branch workflow (GitHub Desktop + VS Code)</h2>
+<p>Jane’s goal this week is to make the “safe loop” automatic: sync → branch → edit → commit → push → PR.</p>
+<h2 id="step-427">Option A (Recommended): GitHub Desktop workflow (Windows)</h2>
+<ol>
+<li>Open GitHub Desktop
+</li>
+<li>Select your repo: hai-rates-10-states
+</li>
+<li>Click Fetch origin (top bar)
+</li>
+<li>Make sure you’re on master:
+<ul>
+<li>Click Current Branch → select master
+</li>
+</ul>
+</li>
+<li>Click Pull origin (if available)
+</li>
+</ol>
+<p class="outcome"><strong>Expected outcome</strong>GitHub Desktop shows “Up to date” on master.</p>
+<h2 id="step-435">Create a feature branch</h2>
+<ol>
+<li>Click Current Branch → New Branch
+</li>
+<li>Name: feat/add-state-filtering
+</li>
+<li>Click Create Branch
+</li>
+<li>Click Publish branch
+</li>
+</ol>
+<p class="outcome"><strong>Expected outcome</strong>Top bar shows feat/add-state-filtering, and the branch is published.</p>
+<h2 id="step-441">Edit the file</h2>
+<ol>
+<li>Click Repository → Open in Visual Studio Code (or open your SAS editor)
+</li>
+<li>Edit: analysis\02-clean.sas<br>(Windows path shown; in docs you can also write analysis/02-clean.sas)
+</li>
+</ol>
+<h2 id="step-444">Commit the change</h2>
+<ol>
+<li>Return to GitHub Desktop → Changes tab
+</li>
+<li>Select the file(s) you want included
+</li>
+<li>Commit message:
+<ul>
+<li>Summary: feat: filter HAI cohort to 10 target states
+</li>
+<li>Description (optional): Limit scope to the 10-state analysis set for reproducible outputs
+</li>
+</ul>
+</li>
+<li>Click Commit to feat/add-state-filtering
+</li>
+<li>Click Push origin
+</li>
+</ol>
+<h3>Expected outcome</h3>
+<ul>
+<li>The History tab shows your commit on the branch
+</li>
+<li>The top bar shows everything is pushed to origin
+</li>
+<li>A PR can now be opened
+</li>
+</ul>
+<h2 id="step-456">Open the PR</h2>
+<ol>
+<li>Click Create Pull Request in GitHub Desktop (preview first if prompted); finish in the browser.
+</li>
+<li>Confirm base = your default branch (the guide uses both main and master); compare = feat/add-state-filtering.
+</li>
+<li>Create PR
+</li>
+</ol>
+<details>
+<summary>Option B (Advanced): VS Code Source Control (no terminal required)</summary><p>If you prefer working inside VS Code once you’re comfortable:</p>
+<ol>
+<li>In GitHub Desktop: Repository → Open in Visual Studio Code
+</li>
+<li>In VS Code, confirm you opened the correct folder:
+<ul>
+<li>Example path: C:\Users\jane.doe\Documents\GitHub\hai-rates-10-states
+</li>
+</ul>
+</li>
+<li>Open Source Control (Ctrl+Shift+G)
+</li>
+<li>Create a branch:
+<ul>
+<li>Click the branch name in the bottom-left status bar → Create new branch
+</li>
+<li>Name: feat/add-state-filtering
+</li>
+</ul>
+</li>
+<li>Edit analysis\02-clean.sas
+</li>
+<li>Stage changes (click + next to the file)
+</li>
+<li>Enter commit message: feat: filter HAI cohort to 10 target states
+</li>
+<li>Click Commit
+</li>
+<li>Click Sync Changes (or Push)
+</li>
+</ol>
+<p class="outcome"><strong>Expected outcome</strong>The branch is pushed and visible on GitHub; you can open a PR.</p>
+<p class="hint"><img class="prompt-icon" src="images/prompt.png" alt="">Pro Tip: You can use CoPilot AI in VSCode and ask it to do these for you!</p>
+</details>
+<h2 id="step-477">Week 6: First pull request (solo)</h2>
+<p>Jane opens a PR even though she’s working alone. This builds a habit that makes collaboration easy later.</p>
+<h2 id="step-479">Create PR (GitHub Desktop)</h2>
+<ol>
+<li>Open GitHub Desktop → ensure your feature branch is selected
+</li>
+<li>Click Create Pull Request
+</li>
+<li>In the browser PR form, fill in:
+<ul>
+<li>Title: feat: filter HAI cohort to 10 target states
+</li>
+<li>Description (copy/paste template):
+<ul>
+<li>What changed:<br>Filter logic in analysis/02-clean.sas to restrict to the 10 target states.
+</li>
+<li>Why:<br>Aligns analysis to project scope and improves reproducibility.
+</li>
+<li>How to verify:<br>Run pipeline and confirm row counts by state match expected list.
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ol>
+<p class="outcome"><strong>Expected outcome</strong>PR exists with a clear rationale and verification steps.</p>
+<p>Why this matters: A PR is an audit-friendly decision note attached to an exact diff. Months later, you can answer “why did we change this?” without guessing.</p>
+</div>
+<nav class="pager" aria-label="Adjacent chapters"><a href="project.html">← Start a real project</a><a class="button" rel="next" href="collaborate.html">Invite a collaborator →</a>
+</nav>
+</article>
+</main>
+<footer>
+<div class="wrap foot"><span>Hitchhiker’s Guide to GitHub for DHQP</span><a href="#reading">Back to content ↑</a>
+</div>
+</footer>
+</body></html>

@@ -2,74 +2,90 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="A beginner’s field guide to GitHub Desktop, from choosing a repository to sharing a reviewed change.">
-<meta name="theme-color" content="#143c37">
-<title>Choose a repository · GitHub Field Guide</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Choose a repository · DHQP GitHub Field Guide</title>
 <link rel="stylesheet" href="guide.css">
 </head>
-<body><a class="skip" href="#task">Skip to content</a>
+<body>
+<a class="skip" href="#reading">Skip to content</a>
 <header>
 <div class="wrap bar"><a class="brand" href="index.html"><span class="mark" aria-hidden="true">⑂</span> GitHub Field Guide</a>
-<nav aria-label="Primary"><a href="index.html">Learning path</a><a href="reference.html">Quick reference</a>
+<nav aria-label="Guide"><a href="index.html#contents">Contents</a><a href="reference.html">Quick reference</a><a href="help.html">Help</a>
 </nav>
 </div>
 </header>
-<main id="main" tabindex="-1" class="wrap lessonlayout">
-<nav class="rail" aria-label="Lessons">
-<h2>Learning path</h2>
-<ol>
-<li><a aria-current="page" href="choose.html"><span aria-hidden="true">01</span>Choose a repository</a>
-</li>
-<li><a href="setup.html"><span aria-hidden="true">02</span>Set up GitHub Desktop</a>
-</li>
-<li><a href="practice.html"><span aria-hidden="true">03</span>Practice Git basics</a>
-</li>
-<li><a href="project.html"><span aria-hidden="true">04</span>Start a project</a>
-</li>
-<li><a href="collaborate.html"><span aria-hidden="true">05</span>Collaborate on a change</a>
-</li>
-<li><a href="help.html"><span aria-hidden="true">06</span>Get help and recover</a>
-</li>
-</ol><a class="side-ref" href="reference.html">Quick reference ↗</a>
+<main class="wrap reader">
+<aside class="sidebar"><a href="index.html#contents">← All chapters</a>
+<nav aria-label="On this page">
+<h2>In this chapter</h2>
+<ul>
+<li><a href="#step-67">Overview</a></li>
+<li><a href="#step-70">SHARE IT Act Context</a></li>
+<li><a href="#step-79">Recommended repository path (GitHub Enterprise vs GitHub Public)</a></li>
+<li><a href="#step-83">How to use this model</a></li>
+<li><a href="#step-92">Collaborating with external partners</a></li></ul>
 </nav>
-<article class="lesson" id="task" tabindex="-1">
-<p class="kicker">Field guide <span>/</span> Task 01 of 06</p>
-<h1>Choose a repository</h1>
-<p class="intro">Decide who needs to see the work before choosing where it lives.</p>
-<div class="body">
-<p>A repository (repo) is a project folder with a history. Git tracks it on your computer; GitHub hosts a copy that people with access can share. The Word guide starts Jane, a SAS analyst, in a private sandbox instead of another folder of “final” files.</p>
-<h2>Which route fits?</h2>
-<dl class="choices">
-<dt>Just learning</dt>
-<dd>Start with an initialized private practice repo you have permission to use. A README gives you a first file to clone. Use made-up examples, not work files.</dd>
-<dt>Working inside a team</dt>
-<dd>Ask the owner whether to join an existing repo before requesting a new one. The guide recommends private-first development in GitHub Enterprise for internal work.</dd>
-<dt>Working with an outside partner</dt>
-<dd>The guide describes invited collaborators in a private Enterprise repo or a private repo in the public-facing organization. Confirm the permitted host, invitation process and access with the owner before choosing.</dd>
-<dt>Releasing to the public</dt>
-<dd>Public means anyone can read it. A journal request is a reason to begin release review, not permission to change visibility. Keep practice separate from publication.</dd>
-</dl>
-<h2>Get your starting point</h2>
-<ol>
-<li>Write down the intended audience and whether you need to read or contribute.</li>
-<li>For organizational work, use the account and request channel your team specifies. Enable two-factor authentication, accept the intended invitation, and sign in with that account.</li>
-<li>Open the repo in your browser. Check the owner, visibility label, README and default branch. If starting an independent exercise, on GitHub choose <strong>+ &rarr; New repository</strong>, select your own account as owner, enter <code>trail-notes</code>, select <strong>Private</strong>, turn on <strong>Add a README file</strong>, and choose <strong>Create repository</strong>. Use your team’s provisioning route for work instead.</li>
-</ol>
-<aside class="note"><strong>Visibility needs review</strong>
-<p>The source calls one Enterprise option “public” while describing it as internal. Those are not interchangeable. Confirm the actual visibility and audience with the owner; do not change a setting to match the example.</p>
 </aside>
+<article class="lesson" id="reading" tabindex="-1"><p class="kicker">Before you start</p>
+<h1>Choose a repository</h1>
+<details class="mobile-index">
+<summary>In this chapter</summary>
+<ul>
+<li><a href="#step-67">Overview</a></li>
+<li><a href="#step-70">SHARE IT Act Context</a></li>
+<li><a href="#step-79">Recommended repository path (GitHub Enterprise vs GitHub Public)</a></li>
+<li><a href="#step-83">How to use this model</a></li>
+<li><a href="#step-92">Collaborating with external partners</a></li></ul>
+</details>
+<div class="body">
+<h2 id="step-67">Overview</h2>
+<p>You’re going from “I have SAS code on a shared drive” to “I can confidently track changes, collaborate, and (when appropriate) publish responsibly.” You’ll start with a private-first code repository, then apply the same habits to individual work, then team collaboration. Remember: git tracks version history of your folder and its contents locally; GitHub hosts these project repositories (a copy of the folder and contents you choose) online, enabling to track progress, go back in time, or collaborate with others on the same project. Public code sharing is intentional and review-driven – often triggered when a peer-review journal or publication requests code availability. This guide assumes you’re on Windows and uses GitHub Desktop for the day-to-day workflow (clone, branch, commit, push, PR). If you become an advanced user, you can optionally use VS Code to speed up editing, reviews, and conflict resolution.</p>
+<h2 id="step-70">SHARE IT Act Context</h2>
+<p>The SHARE IT Act (Source code Harmonization And Reuse in Information Technology Act) reinforces a “share and reuse” approach for custom-developed federal software so agencies can reduce duplication and strengthen transparency and reliability.</p>
+<p>In practice, agencies maintain a public inventory/description of custom-developed code and adopt processes that help others discover and reuse what exists.</p>
+<p>There are real exceptions: code should not be made public when it could expose classified information, privacy-protected data, controlled unclassified information, sensitive operational details, or proprietary/third-party licensed components.</p>
+<p>The guide describes repository scanning and potentially public metadata. Write descriptions for an external reader: no sensitive details, internal hostnames, data specifics or credentials. The guide uses both “will” and “may” for scanning; confirm the current scope and README format with your program.</p>
+<p>Jane starts privately, documents her project and considers public release only after the appropriate reviews. A journal request can start that conversation; it does not authorize release.</p>
+<h2 id="step-79">Recommended repository path (GitHub Enterprise vs GitHub Public)</h2>
+<ul>
+<li>CDC GitHub Enterprise: <a href="https://github.com/cdcent">https://github.com/cdcent</a>.
+</li>
+<li>CDC GitHub Public: <a href="https://github.com/CDCgov">https://github.com/CDCgov</a> (not recommended starting point)
+</li>
+</ul>
+<h2 id="step-83">How to use this model</h2>
+<ul>
+<li>Start in ENT: create a private repository to develop, collaborate, and iterate within the CDC environment.
+</li>
+<li>For broader internal collaboration, ask which visibility setting reaches the intended audience. The Word guide calls this “public within ENT” while also describing it as internal. Do not select Public on that basis.
+</li>
+<li>Jane considers CDCgov for reviewed public release. The source also describes private CDCgov repositories for partner collaboration below; confirm the route for your project.
+</li>
+</ul>
+<p>Repository = a project folder linked to GitHub where your files live.</p>
+<p>Private repository = a project folder that only you and invited people can see and access.</p>
+<p>Public repository = anyone on the internet can see it.</p>
+<p>A shared internal repository is intended for a wider internal audience. Confirm who actually has access.</p>
+<p>Gov public = publicly accessible.</p>
+<h2 id="step-92">Collaborating with external partners</h2>
+<p>If your project involves collaborators outside CDC (e.g., academic partner, state health department contact, laboratory partner) you have two viable paths, and the right one depends on your priorities.</p>
+<ul>
+<li><strong>Option A: private repository in CDCgov.</strong> The guide describes inviting external collaborators to a private repository in the public-facing organization without bringing them into Enterprise. Confirm availability, permissions and any costs with the owner.
+</li>
+<li><strong>Option B: private repository in Enterprise.</strong> The guide also describes onboarding external collaborators into ENT when the team depends on its project or wiki features. Confirm current partner access and feature availability.
+</li>
+<li>Choose with your team: do partners just need to co-develop code, or do they need the Enterprise project tools too?
+</li>
+<li>The guide recommends identifying external collaborators by name and GitHub handle in the access request. Use the designated request channel, not a public issue.
+</li>
+</ul>
 </div>
-<section class="outcome">
-<h2>Expected outcome</h2>
-<p>You can open the intended repository and name its owner, audience and default branch.</p>
-</section>
-<nav class="pager" aria-label="Continue learning"><a href="index.html">← Learning path</a><a class="button" href="setup.html">Set up GitHub Desktop →</a>
+<nav class="pager" aria-label="Adjacent chapters"><a href="index.html">← Guide home</a><a class="button" rel="next" href="access.html">Meet Jane and get access →</a>
 </nav>
 </article>
 </main>
 <footer>
-<div class="wrap foot"><span>Hitchhiker’s Guide to GitHub</span><a href="#main">Back to content ↑</a>
+<div class="wrap foot"><span>Hitchhiker’s Guide to GitHub for DHQP</span><a href="#reading">Back to content ↑</a>
 </div>
 </footer>
 </body></html>

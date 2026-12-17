@@ -654,3 +654,80 @@ summary {
     transform:none;
   }
 }
+
+/* Chapter directory and reading layout */
+.bookgrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0 3rem;
+}
+.path > h2 {
+  font: 500 clamp(2rem, 4vw, 3.25rem)/1.12 Georgia, serif;
+}
+.path > p { margin-top: .5rem; color: var(--muted); }
+.tocgroup {
+  padding: 1.3rem 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: .6rem;
+  background: #fffffa;
+}
+.tocgroup h3 { font-size: 1.2rem; }
+.tocgroup ul, .sidebar ul { list-style: none; padding: 0; margin: .8rem 0 0; }
+.tocgroup a {
+  display: block;
+  padding: .55rem 0;
+  border-top: 1px solid var(--line);
+  text-decoration: none;
+  font-weight: 650;
+}
+.tocgroup small { display: block; font: .76rem/1.6 var(--mono); color: var(--muted); }
+.tocgroup a:hover { text-decoration: underline; }
+.reader {
+  display: grid;
+  grid-template-columns: minmax(10rem, 15rem) minmax(0, 45rem);
+  gap: clamp(2rem, 7vw, 7rem);
+  margin-block: 3rem 4rem;
+  align-items: start;
+}
+.sidebar { padding-right: 1rem; border-right: 1px solid var(--line); }
+.sidebar h2 { margin-top: 1.5rem; font-size: 1rem; }
+.sidebar li { margin-bottom: .5rem; }
+.sidebar li a { display: block; padding: .25rem 0; font-size: .93rem; }
+.reader h1 { padding-bottom: 1rem; border-bottom: 1px solid var(--line); }
+.body { overflow-wrap: anywhere; }
+.body li > ul, .body li > ol { margin: .35rem 0; }
+.body li li { margin-bottom: .3rem; }
+.body pre { overflow-wrap: anywhere; }
+.body blockquote {
+  margin: .75rem 0;
+  padding: .75rem 1rem;
+  border-left: 3px solid #77945c;
+  font: 1.14rem/1.55 Georgia, serif;
+  background: #edf1e6;
+}
+.body .outcome strong { display: block; }
+.screen {
+  margin: 1.1rem 0 2rem;
+  border: 1px solid var(--line);
+  background: #fff;
+  border-radius: .6rem;
+  overflow: hidden;
+}
+.screen img { display: block; max-width: 100%; height: auto; margin: auto; }
+.screen figcaption { background: #eaf0e3; padding: .8rem 1rem; }
+.screen figcaption a { display: block; margin-top: .4rem; }
+.prompt-icon { width: 1.5rem; height: 1.5rem; vertical-align: middle; margin-right: .5rem; }
+.hint { padding: .75rem 1rem; background: #edf1e6; border-radius: .45rem; }
+.mobile-index { display: none; }
+.reader .pager { margin-top: 2rem; }
+@media (max-width: 740px) {
+  .reader { display: block; margin-top: 1.5rem; }
+  .reader > .sidebar { display: none; }
+  .mobile-index { display: block; margin-bottom: 1rem; }
+  .bookgrid { grid-template-columns: 1fr; }
+}
+@media print {
+  .reader { display: block; }
+  .sidebar, .mobile-index { display: none; }
+}

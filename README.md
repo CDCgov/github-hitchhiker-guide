@@ -18,9 +18,9 @@
 
 ## Beginner field guide
 
-The [Hitchhiker's Guide to GitHub](https://improved-waddle-okmnl63.pages.github.io/) is available to signed-in repository readers. It is a six-task, Desktop-first learning path with practice outcomes, a repository-choice guide, troubleshooting and a quick reference. The original Word guide is not included in the site.
+The [Hitchhiker's Guide to GitHub](https://improved-waddle-okmnl63.pages.github.io/) is available to signed-in repository readers. This web edition follows Jane, a SAS analyst, from her first private sandbox through team review and release. The chapters preserve the Word guide’s walkthroughs, screenshots, prompts and examples, with a linked roadmap, quick reference and readiness checklist. Readers do not need the Word file.
 
-The Pages publishing source is the `gh-pages` branch, `/docs` folder. Only the static HTML and CSS in that folder are needed; there is no build or package install. To preview, run `python -m http.server 8000 --bind 127.0.0.1 --directory docs` and open <http://127.0.0.1:8000/>. Use relative links so the same pages work under the repository URL.
+The Pages publishing source is the `gh-pages` branch, `/docs` folder. Only the static HTML, CSS and images in that folder are needed; there is no build or package install. To preview, run `python -m http.server 8000 --bind 127.0.0.1 --directory docs` and open <http://127.0.0.1:8000/>. Use relative links so the same pages work under the repository URL.
 
 ## Overview
 

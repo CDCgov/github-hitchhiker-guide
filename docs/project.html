@@ -2,78 +2,98 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="A beginner’s field guide to GitHub Desktop, from choosing a repository to sharing a reviewed change.">
-<meta name="theme-color" content="#143c37">
-<title>Start a project · GitHub Field Guide</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Start a real project · DHQP GitHub Field Guide</title>
 <link rel="stylesheet" href="guide.css">
 </head>
-<body><a class="skip" href="#task">Skip to content</a>
+<body>
+<a class="skip" href="#reading">Skip to content</a>
 <header>
 <div class="wrap bar"><a class="brand" href="index.html"><span class="mark" aria-hidden="true">⑂</span> GitHub Field Guide</a>
-<nav aria-label="Primary"><a href="index.html">Learning path</a><a href="reference.html">Quick reference</a>
+<nav aria-label="Guide"><a href="index.html#contents">Contents</a><a href="reference.html">Quick reference</a><a href="help.html">Help</a>
 </nav>
 </div>
 </header>
-<main id="main" tabindex="-1" class="wrap lessonlayout">
-<nav class="rail" aria-label="Lessons">
-<h2>Learning path</h2>
-<ol>
-<li><a href="choose.html"><span aria-hidden="true">01</span>Choose a repository</a>
-</li>
-<li><a href="setup.html"><span aria-hidden="true">02</span>Set up GitHub Desktop</a>
-</li>
-<li><a href="practice.html"><span aria-hidden="true">03</span>Practice Git basics</a>
-</li>
-<li><a aria-current="page" href="project.html"><span aria-hidden="true">04</span>Start a project</a>
-</li>
-<li><a href="collaborate.html"><span aria-hidden="true">05</span>Collaborate on a change</a>
-</li>
-<li><a href="help.html"><span aria-hidden="true">06</span>Get help and recover</a>
-</li>
-</ol><a class="side-ref" href="reference.html">Quick reference ↗</a>
+<main class="wrap reader">
+<aside class="sidebar"><a href="index.html#contents">← All chapters</a>
+<nav aria-label="On this page">
+<h2>In this chapter</h2>
+<ul>
+<li><a href="#step-373">Supervisor request dialogue</a></li>
+<li><a href="#step-377">SHARE IT README metadata: the guide’s example</a></li>
+<li><a href="#step-389">Project structure visualization (example)</a></li>
+<li><a href="#step-407">.gitignore file example</a></li></ul>
 </nav>
-<article class="lesson" id="task" tabindex="-1">
-<p class="kicker">Field guide <span>/</span> Task 04 of 06</p>
-<h1>Start a project</h1>
-<p class="intro">Give the next person enough information to repeat your work. Keep data separate from the code that uses it.</p>
-<div class="body">
-<ol>
-<li><strong>Choose a home.</strong> Use the <a href="choose.html">repository-choice guide</a> for your first work project. For this exercise, stay in the private practice repo. Fetch, pull and create <code>feat/add-demo</code>.</li>
-<li><strong>Lay out the files.</strong> Add <code>analysis/01-demo.sas</code> and <code>docs/method.md</code>. Put reusable macros in <code>src/</code> when you have them. The guide separates analysis, reusable code, method notes and generated outputs.</li>
-<li><strong>Make a repeatable example.</strong> Save the SAS below as the demo. In the method note, explain that the values are invented. In the README, describe the purpose, the SAS dependency, how to run the file and what output to expect.<pre><code>data work.trail;
-  input distance;
-  datalines;
-2
-4
-;
-run;
-proc means data=work.trail mean;
-  var distance;
-run;</code></pre>If you have SAS, run the program: the mean should be 3. Without SAS, review the two values and say in the PR that you did not run it.</li>
-<li><strong>Keep inputs and output out of Git.</strong> Use approved storage for real data. Add these patterns to <code>.gitignore</code> at the repo root, preserving existing entries:<pre><code>data/
-raw-data/
-extracts/
-outputs/
-*.sas7bdat
-*.log
-*.lst</code></pre>Ignore rules apply to untracked files. They do not remove tracked files or erase history. Inspect Changes before committing.</li>
-<li><strong>Document the decision.</strong> Commit the intended files, publish or push the branch, and open a PR. Say what changed, why, and how you verified it. Use this loop even when working solo.</li>
-</ol>
-<aside class="note"><strong>SHARE IT: confirm the current template</strong>
-<p>The source connects SHARE IT to discovery and reuse of federal software and says metadata may be public. It refers both to private project READMEs and to “all projects,” and describes scanning as both definite and possible. Confirm scope, placement, fields and scanning with your program before using a template. Do not paste the guide’s unrelated project description or contact into your README.</p>
 </aside>
+<article class="lesson" id="reading" tabindex="-1"><p class="kicker">Month 2</p>
+<h1>Start a real project</h1>
+<details class="mobile-index">
+<summary>In this chapter</summary>
+<ul>
+<li><a href="#step-373">Supervisor request dialogue</a></li>
+<li><a href="#step-377">SHARE IT README metadata: the guide’s example</a></li>
+<li><a href="#step-389">Project structure visualization (example)</a></li>
+<li><a href="#step-407">.gitignore file example</a></li></ul>
+</details>
+<div class="body">
+<h2 id="step-373">Supervisor request dialogue</h2>
+<blockquote>Dr. Smith: &quot;Jane, can you run the Hospital Acquired Infection (HAI) rates across 10 states and document the methods? We may submit this to a journal.&quot;</blockquote>
+<blockquote>Jane: &quot;Yes. I’ll put code and documentation in a private GitHub repo so it’s reproducible.&quot;</blockquote>
+<blockquote>Dr. Smith: &quot;Start private. We&#x27;ll discuss publishing if the journal requests it.&quot;</blockquote>
+<h2 id="step-377">SHARE IT README metadata: the guide’s example</h2>
+<p>The source says metadata may be scanned and made public, and variously describes the block as applying to private projects or all projects. Confirm the current scope and placement with your program.</p>
+<p>The guide illustrates putting a compliance block at the top of the README. Use the <a href="https://cdc.sharepoint.com/sites/ncezid-data-support/SitePages/NCEZID-README-Code-Generator-Tool.aspx">NCEZID README Code Generator</a> (CDC SharePoint sign-in) for the current template. The example below describes PHoeNIx, not Jane’s HAI project; do not copy another project’s contact or description as your own.</p>
+<pre><code>SHARE IT Act Compliance
+Organization: CDC/NCEZID/DHQP/CEMB
+Contact email: [project contact]
+Description: PHoeNIx (Portable Healthcare Nextgen Informatics pipeline) is a standardized, containerized Nextflow pipeline developed and maintained by CDC’s Division of Healthcare Quality Promotion (DHQP) to support genomic surveillance of healthcare-associated bacterial pathogens. Designed for public health laboratories, the pipeline processes sequencing data to perform quality control, taxonomic confirmation, genome assembly, sequence typing (MLST), plasmid detection, and identification of antimicrobial resistance and hypervirulence genes. PHoeNIx provides reproducible, portable analyses that generate outputs compatible with downstream investigations such as outbreak detection and molecular epidemiology, supporting the CDC AR Lab Network mission to rapidly detect emerging antimicrobial resistance threats.
+Languages: Python, Nextflow, Shell, Other
+Purpose of the SHARE IT Act:
+The SHARE IT Act is a federal law that says government agencies like CDC must be more transparent about the software we build using federal funds. CDC publishes a public list that describes what custom-developed software we’ve created. This helps other agencies know what exists so we’re not reinventing the wheel.</code></pre>
+<p>Important: because metadata may be public, write your Description so it is safe for external readers (no sensitive operational detail, no internal hostnames, no data specifics, no credentials).</p>
+<p class="hint"><img class="prompt-icon" src="images/prompt.png" alt="">Recommend using Chat Bot to help you with these sections. Apply what you learned above about ## Context and ## Ask Prompting techniques.</p>
+<h2 id="step-389">Project structure visualization (example)</h2>
+<pre><code>hai-rates-10-states/
+├─ README.md
+├─ docs/
+│  ├─ methodology.md
+│  └─ data-sources.md
+├─ src/
+│  └─ macros/
+├─ analysis/
+│  ├─ 01-ingest.sas
+│  ├─ 02-clean.sas
+│  ├─ 03-model.sas
+│  └─ 04-tables.sas
+├─ outputs/
+│  ├─ tables/
+│  └─ figures/
+└─ .gitignore</code></pre>
+<p class="hint"><img class="prompt-icon" src="images/prompt.png" alt="">What is .gitignore? --- Try expanding the question with your own context.</p>
+<h2 id="step-407">.gitignore file example</h2>
+<p>A .gitignore file tells Git which untracked files to leave out. It does not remove tracked data or erase history. Keep real data in approved storage.</p>
+<pre><code># SAS outputs and temporary files
+*.log
+*.lst
+*.sas7bdat
+*.sas7bndx
+*.sas7bcat
+*.sas7bvew
+# Local/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+# Data folders (do not commit raw data)
+data/
+raw-data/
+extracts/</code></pre>
 </div>
-<section class="outcome">
-<h2>Expected outcome</h2>
-<p>Someone else can find the demo, its inputs and expected result from the README. The PR contains code and documentation, not real data or generated files.</p>
-</section>
-<nav class="pager" aria-label="Continue learning"><a href="practice.html">← Previous task</a><a class="button" href="collaborate.html">Collaborate on a change →</a>
+<nav class="pager" aria-label="Adjacent chapters"><a href="branch.html">← Branch, open a PR and repeat</a><a class="button" rel="next" href="habits.html">Build a feature and review it solo →</a>
 </nav>
 </article>
 </main>
 <footer>
-<div class="wrap foot"><span>Hitchhiker’s Guide to GitHub</span><a href="#main">Back to content ↑</a>
+<div class="wrap foot"><span>Hitchhiker’s Guide to GitHub for DHQP</span><a href="#reading">Back to content ↑</a>
 </div>
 </footer>
 </body></html>

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join a team project · DHQP GitHub Field Guide</title>
+<link rel="stylesheet" href="guide.css">
+</head>
+<body>
+<a class="skip" href="#reading">Skip to content</a>
+<header>
+<div class="wrap bar"><a class="brand" href="index.html"><span class="mark" aria-hidden="true">⑂</span> GitHub Field Guide</a>
+<nav aria-label="Guide"><a href="index.html#contents">Contents</a><a href="reference.html">Quick reference</a><a href="help.html">Help</a>
+</nav>
+</div>
+</header>
+<main class="wrap reader">
+<aside class="sidebar"><a href="index.html#contents">← All chapters</a>
+<nav aria-label="On this page">
+<h2>In this chapter</h2>
+<ul>
+<li><a href="#step-553">Manager dialogue</a></li>
+<li><a href="#step-555">Three team workflow elements</a></li>
+<li><a href="#step-559">How this is enforced (GitHub web UI)</a></li>
+<li><a href="#step-567">First team PR example (GitHub Desktop → Create Pull Request)</a></li></ul>
+</nav>
+</aside>
+<article class="lesson" id="reading" tabindex="-1"><p class="kicker">Month 5</p>
+<h1>Join a team project</h1>
+<details class="mobile-index">
+<summary>In this chapter</summary>
+<ul>
+<li><a href="#step-553">Manager dialogue</a></li>
+<li><a href="#step-555">Three team workflow elements</a></li>
+<li><a href="#step-559">How this is enforced (GitHub web UI)</a></li>
+<li><a href="#step-567">First team PR example (GitHub Desktop → Create Pull Request)</a></li></ul>
+</details>
+<div class="body">
+<aside class="note">The settings below illustrate Sarah’s team workflow. Ask your repository owner what review requirements apply to your project.</aside>
+<h2 id="step-553">Manager dialogue</h2>
+<blockquote>Sarah (team lead): “We’re moving this into the broader Epi team repo.”<br>Jane: “Great. Let’s protect main and require reviews.”</blockquote>
+<h2 id="step-555">Three team workflow elements</h2>
+<ul>
+<li>In Jane’s team, work happens on topic branches instead of directly on the default branch.
+</li>
+<li>Jane’s team example uses at least one reviewer and testing notes. Follow your receiving repository’s actual review rules.
+</li>
+<li>Daily standup: surface what needs review so work doesn’t stall
+</li>
+</ul>
+<h2 id="step-559">How this is enforced (GitHub web UI)</h2>
+<p>In the repo (web):</p>
+<ul>
+<li>Settings → Branches → Add branch protection rule
+<ul>
+<li>Branch name pattern: master
+</li>
+<li>Require pull request reviews before merging
+</li>
+<li>Require status checks (if your org uses them)
+</li>
+<li>Restrict who can push to matching branches (optional)
+</li>
+</ul>
+</li>
+</ul>
+<p class="outcome"><strong>Expected outcome</strong>Everyone uses branches + PRs; master stays trustworthy.</p>
+<h2 id="step-567">First team PR example (GitHub Desktop → Create Pull Request)</h2>
+<ul>
+<li>Title: feat: add HAI 10-state pipeline (ingest -&gt; clean -&gt; model -&gt; tables)
+</li>
+<li>Branch: feat/hai-10-state-pipeline
+</li>
+<li>Summary: Adds programs 01–04, documents assumptions in docs\methodology.md, updates .gitignore, adds a short run guide.
+</li>
+<li>Testing: Ran 01–04 in order using approved data storage; confirmed counts match baseline report.
+</li>
+<li>Risk: Low; additive changes; data remains outside git.
+</li>
+</ul>
+</div>
+<nav class="pager" aria-label="Adjacent chapters"><a href="conflict.html">← Resolve a merge conflict</a><a class="button" rel="next" href="release.html">Prepare a reviewed release →</a>
+</nav>
+</article>
+</main>
+<footer>
+<div class="wrap foot"><span>Hitchhiker’s Guide to GitHub for DHQP</span><a href="#reading">Back to content ↑</a>
+</div>
+</footer>
+</body></html>

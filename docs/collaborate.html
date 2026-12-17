@@ -2,70 +2,104 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="A beginner’s field guide to GitHub Desktop, from choosing a repository to sharing a reviewed change.">
-<meta name="theme-color" content="#143c37">
-<title>Collaborate on a change · GitHub Field Guide</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Invite a collaborator · DHQP GitHub Field Guide</title>
 <link rel="stylesheet" href="guide.css">
 </head>
-<body><a class="skip" href="#task">Skip to content</a>
+<body>
+<a class="skip" href="#reading">Skip to content</a>
 <header>
 <div class="wrap bar"><a class="brand" href="index.html"><span class="mark" aria-hidden="true">⑂</span> GitHub Field Guide</a>
-<nav aria-label="Primary"><a href="index.html">Learning path</a><a href="reference.html">Quick reference</a>
+<nav aria-label="Guide"><a href="index.html#contents">Contents</a><a href="reference.html">Quick reference</a><a href="help.html">Help</a>
 </nav>
 </div>
 </header>
-<main id="main" tabindex="-1" class="wrap lessonlayout">
-<nav class="rail" aria-label="Lessons">
-<h2>Learning path</h2>
-<ol>
-<li><a href="choose.html"><span aria-hidden="true">01</span>Choose a repository</a>
-</li>
-<li><a href="setup.html"><span aria-hidden="true">02</span>Set up GitHub Desktop</a>
-</li>
-<li><a href="practice.html"><span aria-hidden="true">03</span>Practice Git basics</a>
-</li>
-<li><a href="project.html"><span aria-hidden="true">04</span>Start a project</a>
-</li>
-<li><a aria-current="page" href="collaborate.html"><span aria-hidden="true">05</span>Collaborate on a change</a>
-</li>
-<li><a href="help.html"><span aria-hidden="true">06</span>Get help and recover</a>
-</li>
-</ol><a class="side-ref" href="reference.html">Quick reference ↗</a>
+<main class="wrap reader">
+<aside class="sidebar"><a href="index.html#contents">← All chapters</a>
+<nav aria-label="On this page">
+<h2>In this chapter</h2>
+<ul>
+<li><a href="#step-492">Colleague dialogue</a></li>
+<li><a href="#step-496">Adding first collaborator steps (Windows + org workflow)</a></li>
+<li><a href="#step-503">John’s contribution (GitHub Desktop)</a></li>
+<li><a href="#step-504">John’s setup</a></li>
+<li><a href="#step-508">Sync + branch</a></li>
+<li><a href="#step-514">Edit + commit</a></li></ul>
 </nav>
-<article class="lesson" id="task" tabindex="-1">
-<p class="kicker">Field guide <span>/</span> Task 05 of 06</p>
-<h1>Collaborate on a change</h1>
-<p class="intro">One person proposes a change. Another checks the actual difference and how it was tested.</p>
+</aside>
+<article class="lesson" id="reading" tabindex="-1"><p class="kicker">Month 3</p>
+<h1>Invite a collaborator</h1>
+<details class="mobile-index">
+<summary>In this chapter</summary>
+<ul>
+<li><a href="#step-492">Colleague dialogue</a></li>
+<li><a href="#step-496">Adding first collaborator steps (Windows + org workflow)</a></li>
+<li><a href="#step-503">John’s contribution (GitHub Desktop)</a></li>
+<li><a href="#step-504">John’s setup</a></li>
+<li><a href="#step-508">Sync + branch</a></li>
+<li><a href="#step-514">Edit + commit</a></li></ul>
+</details>
 <div class="body">
+<h2 id="step-492">Colleague dialogue</h2>
+<blockquote>John Smith: “Can I add stratification by facility type?”<br>Jane: “Yes. Please open a PR so we can review and document the definition.”</blockquote>
+<blockquote>You think: “This is why we practiced PRs solo—so collaboration feels normal.”</blockquote>
+<h2 id="step-496">Adding first collaborator steps (Windows + org workflow)</h2>
 <ol>
-<li><strong>Arrange access.</strong> Ask the repo owner to invite the contributor through the team’s usual process with access appropriate to the task. If you’re working alone, practice writing the PR; don’t treat a self-check as independent approval.</li>
-<li><strong>Contributor: sync and branch.</strong> Clone once, or fetch and pull the default branch. Create <code>docs/explain-mean</code>. In the method note, explain why the mean of 2 and 4 is 3. Commit, then publish or push.</li>
-<li><strong>Contributor: open the PR.</strong> Confirm base and compare. Use this short description:<pre><code>What: Explain the sample mean.
-Why: Make the demo easy to check.
-Verify: (2 + 4) / 2 = 3.</code></pre>Request a reviewer if available.</li>
-<li><strong>Reviewer: check the diff.</strong> Open <strong>Files changed</strong>. Compare the wording to the example and leave a specific comment if something is unclear. The contributor edits on the same branch, commits and pushes; the existing PR updates.</li>
-<li><strong>Finish together.</strong> Follow the repo’s actual reviews and checks. An authorized person merges when ready. Everyone switches to the default branch, fetches and pulls. Use an issue for a follow-up rather than bundling unrelated changes.</li>
+<li>The team lead or admin adds John’s account with access appropriate to his task.
+</li>
+<li>John clones the repo with GitHub Desktop (or pulls if already cloned).
+</li>
+<li>John creates a branch feat/stratify-facility-type.
+</li>
+<li>John commits + pushes and opens a PR.
+</li>
+<li>Jane reviews, requests doc updates if needed, then approves.
+</li>
 </ol>
-<details>
-<summary>Two people edited the same line</summary>
-<p>A conflict means Git cannot pick the final text. Update your topic branch from the default branch using the team’s usual workflow. When Desktop lists a conflicted file, open it in your editor, compare both versions and agree on the wording with the other author. Save one final version without conflict markers. Return to Desktop, continue the merge when resolved, verify the file, then push the topic branch.</p>
-</details>
-<details>
-<summary>Optional: moving from a sandbox to a team</summary>
-<p>The guide illustrates protected branches, reviewers, status checks, issue tracking and role-based access. These are examples, not a universal reviewer count or permission scheme. Ask the maintainer which settings and roles apply. A milestone tag can identify an exact version without making it public.</p>
-</details>
+<h2 id="step-503">John’s contribution (GitHub Desktop)</h2>
+<h2 id="step-504">John’s setup</h2>
+<ol>
+<li>Open GitHub Desktop
+</li>
+<li>File → Clone repository… → select hai-rates-10-states
+</li>
+<li>Click Clone
+</li>
+</ol>
+<h2 id="step-508">Sync + branch</h2>
+<ol>
+<li>Click Fetch origin
+</li>
+<li>Select master and Pull origin
+</li>
+<li>Current Branch → New Branch
+</li>
+<li>Name: feat/stratify-facility-type
+</li>
+<li>Create Branch → Publish branch
+</li>
+</ol>
+<h2 id="step-514">Edit + commit</h2>
+<ol>
+<li>Edit analysis\03-model.sas (VS Code recommended)
+</li>
+<li>GitHub Desktop → Changes
+</li>
+<li>Commit summary: feat: stratify HAI rates by facility type
+</li>
+<li>Commit → Push origin
+</li>
+<li>Create Pull Request
+</li>
+</ol>
+<p class="outcome"><strong>Expected outcome</strong>PR is open and ready for review.</p>
 </div>
-<section class="outcome">
-<h2>Expected outcome</h2>
-<p>The PR records the change, reason, verification and feedback. After merge, both contributors can see the same result on the default branch.</p>
-</section>
-<nav class="pager" aria-label="Continue learning"><a href="project.html">← Previous task</a><a class="button" href="help.html">Get help and recover →</a>
+<nav class="pager" aria-label="Adjacent chapters"><a href="habits.html">← Build a feature and review it solo</a><a class="button" rel="next" href="conflict.html">Resolve a merge conflict →</a>
 </nav>
 </article>
 </main>
 <footer>
-<div class="wrap foot"><span>Hitchhiker’s Guide to GitHub</span><a href="#main">Back to content ↑</a>
+<div class="wrap foot"><span>Hitchhiker’s Guide to GitHub for DHQP</span><a href="#reading">Back to content ↑</a>
 </div>
 </footer>
 </body></html>

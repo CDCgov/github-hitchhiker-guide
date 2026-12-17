@@ -2,92 +2,107 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="A beginner’s field guide to GitHub Desktop, from choosing a repository to sharing a reviewed change.">
-<meta name="theme-color" content="#143c37">
-<title>Quick reference · GitHub Field Guide</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quick reference commands · DHQP GitHub Field Guide</title>
 <link rel="stylesheet" href="guide.css">
 </head>
-<body><a class="skip" href="#task">Skip to content</a>
+<body>
+<a class="skip" href="#reading">Skip to content</a>
 <header>
 <div class="wrap bar"><a class="brand" href="index.html"><span class="mark" aria-hidden="true">⑂</span> GitHub Field Guide</a>
-<nav aria-label="Primary"><a href="index.html">Learning path</a><a aria-current="page" href="reference.html">Quick reference</a>
+<nav aria-label="Guide"><a href="index.html#contents">Contents</a><a href="reference.html">Quick reference</a><a href="help.html">Help</a>
 </nav>
 </div>
 </header>
-<main id="main" tabindex="-1" class="wrap lessonlayout">
-<nav class="rail" aria-label="Lessons">
-<h2>Learning path</h2>
-<ol>
-<li><a href="choose.html"><span aria-hidden="true">01</span>Choose a repository</a>
-</li>
-<li><a href="setup.html"><span aria-hidden="true">02</span>Set up GitHub Desktop</a>
-</li>
-<li><a href="practice.html"><span aria-hidden="true">03</span>Practice Git basics</a>
-</li>
-<li><a href="project.html"><span aria-hidden="true">04</span>Start a project</a>
-</li>
-<li><a href="collaborate.html"><span aria-hidden="true">05</span>Collaborate on a change</a>
-</li>
-<li><a href="help.html"><span aria-hidden="true">06</span>Get help and recover</a>
-</li>
-</ol><a class="side-ref" href="reference.html">Quick reference ↗</a>
-</nav>
-<article class="lesson" id="task" tabindex="-1">
-<p class="kicker">Field guide / Reference</p>
-<h1>Quick reference</h1>
-<p class="intro">Look up the next Desktop action without breaking your flow.</p>
-<div class="body">
-<h2>The daily loop</h2>
-<p>Start on the default branch. Fetch and pull, create a topic branch, edit, commit, push, open a PR, review and merge. Pull the merged change back to your computer.</p>
-<dl class="choices">
-<dt>Clone</dt>
-<dd>Copy the remote project and its Git history onto your computer. Do this once per working copy.</dd>
-<dt>Fetch origin</dt>
-<dd>Check GitHub for updates without changing your working files.</dd>
-<dt>Pull origin</dt>
-<dd>Bring available remote commits into your current local branch.</dd>
-<dt>Current branch → New branch</dt>
-<dd>Start a parallel line of work. Use a descriptive name such as docs/first-note.</dd>
-<dt>Changes → Commit</dt>
-<dd>Record the selected edits and a short message locally. History shows what changed and when.</dd>
-<dt>Publish branch / Push origin</dt>
-<dd>Send a new branch / send later commits to its remote counterpart.</dd>
-<dt>Create Pull Request</dt>
-<dd>Propose combining the compare branch into the base branch. Describe what, why and how to verify.</dd>
-<dt>Revert changes in commit</dt>
-<dd>Create a new commit that reverses a previous one; don’t confuse this with discarding uncommitted edits.</dd>
-</dl>
-<h2>Beyond the beginner path</h2>
-<details>
-<summary>Optional: terminal equivalents</summary>
-<p>Run these in your clone, one at a time. Start on the default branch with no pending edits; edit and save the README after creating the branch.</p><pre><code>git fetch
-git pull --ff-only
-git switch -c docs/second-note
-# Edit README.md now
-git add README.md
-git commit -m "docs: add second practice note"
-git push -u origin docs/second-note</code></pre>
-<p>Open the PR on GitHub. Use <code>git status</code> to check your branch and changes at any point.</p>
-</details>
-<details>
-<summary>Optional: forks, automation and release preparation</summary>
-<p>A fork is your own hosted copy. Where the project permits, branch on a fork and open a PR back to the original repo. Maintainers can use CODEOWNERS to suggest reviewers and GitHub Actions to automate checks. Follow the project’s actual contribution process.</p>
-<p>Before a public release, review history and files for data, secrets and internal details; check licensing, notices, run instructions, safe metadata and relevant security and release reviews. Publication is a separate decision from merging or tagging a version.</p>
-</details>
-<h2>Source guidance to confirm</h2>
-<p>Adapted from <cite>Hitchhikers Guide to GitHub for DHQP</cite>. Its account and access screenshots, internal request links and project-specific metadata example are not reproduced here.</p>
+<main class="wrap reader">
+<aside class="sidebar"><a href="index.html#contents">← All chapters</a>
+<nav aria-label="On this page">
+<h2>In this chapter</h2>
 <ul>
-<li><strong>Repository choice:</strong> confirm actual visibility, partner access and provisioning rather than relying on the organization name.</li>
-<li><strong>SHARE IT:</strong> confirm the current scope and README template with the responsible program. The source’s scan and placement statements differ in scope.</li>
-<li><strong>Team review:</strong> the narrative’s one-reviewer example differs from this repository’s contribution instructions. Use the receiving repo’s instructions, not the example.</li>
+<li><a href="#step-763">Daily Work (GitHub Desktop)</a></li>
+<li><a href="#step-779">When You Mess Up (GitHub Desktop)</a></li>
+<li><a href="#step-787">Team Collaboration (GitHub Desktop)</a></li></ul>
+</nav>
+</aside>
+<article class="lesson" id="reading" tabindex="-1"><p class="kicker">Field reference</p>
+<h1>Quick reference commands</h1>
+<details class="mobile-index">
+<summary>In this chapter</summary>
+<ul>
+<li><a href="#step-763">Daily Work (GitHub Desktop)</a></li>
+<li><a href="#step-779">When You Mess Up (GitHub Desktop)</a></li>
+<li><a href="#step-787">Team Collaboration (GitHub Desktop)</a></li></ul>
+</details>
+<div class="body">
+<aside class="note">Substitute your own branch and file names. Discard and restore remove local edits; use revert to undo a shared commit without rewriting history.</aside>
+<h2 id="step-763">Daily Work (GitHub Desktop)</h2>
+<ul>
+<li>Fetch origin — check for updates from GitHub
+</li>
+<li>Pull origin — download updates to your current branch
+</li>
+<li>Current Branch → New Branch — start work safely on feat/... / fix/... / docs/...
+</li>
+<li>Changes tab → Commit to &lt;branch&gt; — create a labeled checkpoint
+</li>
+<li>Push origin — upload commits to GitHub
+</li>
+<li>Create Pull Request — open a PR in the browser
+</li>
+<li>History tab — review what changed and when
+</li>
+<li>Branch delete after merge — keep your repo tidy
+</li>
 </ul>
-<p>Stuck on a specific action? <a href="help.html">Find the symptom in troubleshooting</a>.</p>
+<details>
+<summary>Optional advanced equivalent (run in VS Code terminal):</summary><pre><code>git fetch         # check for remote updates
+git pull          # pull remote updates into current branch
+git checkout -b feat/x   # create a branch
+git add &lt;file&gt;    # stage changes
+git commit -m &quot;feat: ...&quot;  # commit checkpoint
+git push -u origin feat/x   # push branch to remote</code></pre>
+</details>
+<h2 id="step-779">When You Mess Up (GitHub Desktop)</h2>
+<ul>
+<li>Changes tab → Discard changes — throw away local edits you don’t want
+</li>
+<li>History tab → Revert commit — safely undo a commit by creating a new commit
+</li>
+<li>Stash changes (if enabled/available) — temporarily park unfinished work
+</li>
+<li>Reset caution — avoid destructive resets unless trained/approved
+</li>
+</ul>
+<details>
+<summary>Optional advanced equivalent:</summary><pre><code>git restore &lt;file&gt;         # discard unstaged changes
+git revert &lt;commit&gt;        # safe undo via new commit</code></pre>
+</details>
+<h2 id="step-787">Team Collaboration (GitHub Desktop)</h2>
+<ul>
+<li>Always Fetch/Pull before starting work
+</li>
+<li>Work on branches, not master
+</li>
+<li>Push origin early so reviewers can see progress
+</li>
+<li>Create Pull Request with clear “what/why/how to verify”
+</li>
+<li>Resolve conflicts in VS Code when prompted
+</li>
+</ul>
+<details>
+<summary>Optional advanced equivalent:</summary><pre><code>git checkout master
+git pull
+git checkout feat/your-branch
+git merge master   # keep your branch updated (if your team uses merge updates)</code></pre>
+</details>
 </div>
+<nav class="pager" aria-label="Adjacent chapters"><a href="roadmap.html">← Step-by-step roadmap</a><a class="button" rel="next" href="checklist.html">Readiness checklist →</a>
+</nav>
 </article>
 </main>
 <footer>
-<div class="wrap foot"><span>Hitchhiker’s Guide to GitHub</span><a href="#main">Back to content ↑</a>
+<div class="wrap foot"><span>Hitchhiker’s Guide to GitHub for DHQP</span><a href="#reading">Back to content ↑</a>
 </div>
 </footer>
 </body></html>

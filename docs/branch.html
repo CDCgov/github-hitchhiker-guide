@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Branch, open a PR and repeat · DHQP GitHub Field Guide</title>
+<link rel="stylesheet" href="guide.css">
+</head>
+<body>
+<a class="skip" href="#reading">Skip to content</a>
+<header>
+<div class="wrap bar"><a class="brand" href="index.html"><span class="mark" aria-hidden="true">⑂</span> GitHub Field Guide</a>
+<nav aria-label="Guide"><a href="index.html#contents">Contents</a><a href="reference.html">Quick reference</a><a href="help.html">Help</a>
+</nav>
+</div>
+</header>
+<main class="wrap reader">
+<aside class="sidebar"><a href="index.html#contents">← All chapters</a>
+<nav aria-label="On this page">
+<h2>In this chapter</h2>
+<ul>
+<li><a href="#step-265">Week 1–2: Day 3–5 (Branching) with GitHub Desktop steps</a></li>
+<li><a href="#step-279">Day 3–5: Practice branching + PR workflow (GitHub Desktop)</a></li>
+<li><a href="#step-281">Create a branch</a></li>
+<li><a href="#step-298">Commit + push</a></li>
+<li><a href="#step-303">Open a Pull Request</a></li>
+<li><a href="#step-316">Week 1–2: Day 6–10 (Muscle memory) with GitHub Desktop actions</a></li>
+<li><a href="#step-345">Day 6–10: Build muscle memory (GitHub Desktop)</a></li>
+<li><a href="#step-353">Key GitHub Desktop buttons you’ll use constantly:</a></li>
+<li><a href="#step-361">Week 3-4: Checkpoint</a></li>
+<li><a href="#step-363">Self-assessment checklist:</a></li>
+<li><a href="#step-368">Decision:</a></li></ul>
+</nav>
+</aside>
+<article class="lesson" id="reading" tabindex="-1"><p class="kicker">Days 3–10</p>
+<h1>Branch, open a PR and repeat</h1>
+<details class="mobile-index">
+<summary>In this chapter</summary>
+<ul>
+<li><a href="#step-265">Week 1–2: Day 3–5 (Branching) with GitHub Desktop steps</a></li>
+<li><a href="#step-279">Day 3–5: Practice branching + PR workflow (GitHub Desktop)</a></li>
+<li><a href="#step-281">Create a branch</a></li>
+<li><a href="#step-298">Commit + push</a></li>
+<li><a href="#step-303">Open a Pull Request</a></li>
+<li><a href="#step-316">Week 1–2: Day 6–10 (Muscle memory) with GitHub Desktop actions</a></li>
+<li><a href="#step-345">Day 6–10: Build muscle memory (GitHub Desktop)</a></li>
+<li><a href="#step-353">Key GitHub Desktop buttons you’ll use constantly:</a></li>
+<li><a href="#step-361">Week 3-4: Checkpoint</a></li>
+<li><a href="#step-363">Self-assessment checklist:</a></li>
+<li><a href="#step-368">Decision:</a></li></ul>
+</details>
+<div class="body">
+<h2 id="step-265">Week 1–2: Day 3–5 (Branching) with GitHub Desktop steps</h2>
+<details class="prompt">
+<summary><img class="prompt-icon" src="images/prompt.png" alt="">Suggested prompt</summary><pre>## CONTEXT
+I am new to GitHub and currently learning the basics of version control. I want to understand how branching, pull requests, and pulling updates works in Git and Github, including their purpose and best practices. My goal is to use branching and pull requests effectively when managing code changes for projects (e.g., converting SAS to R or Python) without disrupting the main codebase. I am learning git using Github Desktop.
+## ASK
+- What is a branch in Git/Github, and why is it important?
+- What is a pull request in Git/Github, and why is it important?
+- What does pulling mean, and when should I use it?
+- Explain the branching workflow (how to create, switch, and merge branches)
+- Provide best practices for using branches, pull requests, and pulling in collaborative projects
+- Show an example of creating a pull request and merging a branch using Github Desktop
+- Show an example of pulling updates using Github Desktop.</pre>
+</details>
+<h2 id="step-279">Day 3–5: Practice branching + PR workflow (GitHub Desktop)</h2>
+<p>Jane learns the safest habit: never experiment directly on master.</p>
+<h2 id="step-281">Create a branch</h2>
+<ol>
+<li>In GitHub Desktop, click Current Branch
+</li>
+<li>Click New Branch
+</li>
+<li>Name the branch: feat/add-sas-macro-template
+</li>
+<li>Click Create Branch
+</li>
+<li>Click Publish branch (this makes it exist on GitHub)
+</li>
+</ol>
+<p class="outcome"><strong>Expected outcome</strong>The top bar shows you’re on feat/add-sas-macro-template, and the branch is published.</p>
+<p>Make a change<br>Create: src\util-macros.sas</p>
+<pre><code>%macro print_ds(ds=);
+  %if %length(&amp;ds)=0 %then %do;
+    %put ERROR: ds= is required.;
+    %return;
+  %end;
+
+  proc print data=&amp;ds(obs=10);
+  run;
+%mend;</code></pre>
+<h2 id="step-298">Commit + push</h2>
+<ol>
+<li>In GitHub Desktop → Changes tab
+</li>
+<li>Summary: feat: add reusable macro template for printing datasets
+</li>
+<li>Click Commit to feat/add-sas-macro-template
+</li>
+<li>Click Push origin
+</li>
+</ol>
+<h2 id="step-303">Open a Pull Request</h2>
+<ol>
+<li>Click Create Pull Request (GitHub Desktop opens a browser page)
+</li>
+<li>In GitHub (web), verify:
+<ul>
+<li>Base: master
+</li>
+<li>Compare: feat/add-sas-macro-template
+</li>
+</ul>
+</li>
+<li>Create the Pull Request (PR)
+</li>
+</ol>
+<h3>Expected outcome</h3>
+<ul>
+<li>The PR shows a clear difference (diff) and commit history
+</li>
+<li>Merging the PR updates master
+</li>
+<li>After merge, you can delete the branch in GitHub (web) or GitHub Desktop
+</li>
+</ul>
+<p>Why this matters: PRs create an auditable, readable decision trail—especially important for government work.</p>
+<h2 id="step-316">Week 1–2: Day 6–10 (Muscle memory) with GitHub Desktop actions</h2>
+<details class="prompt">
+<summary><img class="prompt-icon" src="images/prompt.png" alt="">Suggested prompt</summary><pre>## CONTEXT
+I am on Day 6–10 of a guided GitHub tutorial focused on building muscle memory using GitHub Desktop.
+The daily loop includes:
+- Make a small change in a new branch (e.g., docs/...)
+- Commit with a clear message
+- Push origin
+- Open a Pull Request (PR)
+- Merge PR
+- Delete branch
+Key GitHub Desktop buttons:
+- Fetch origin (check for updates)
+- Pull origin (download updates)
+- Push origin (upload commits)
+- Create Pull Request
+Expected outcome: My repo history becomes a clean sequence of small, understandable decisions.
+## ASK
+- Explain why this workflow is important for version control and collaboration.
+- Provide a step-by-step guide for completing this loop in GitHub Desktop.
+Share best practices for:
+- Creating branches
+- Writing commit messages
+- Managing Pull Requests
+How do Fetch, Pull, and Push differ, and when should I use each?</pre>
+</details>
+<h2 id="step-345">Day 6–10: Build muscle memory (GitHub Desktop)</h2>
+<p>Repeat this loop daily until it feels routine:</p>
+<ul>
+<li>☐ Make a small change in a new branch (docs/... is perfect)
+</li>
+<li>☐ Commit with a clear message
+</li>
+<li>☐ Push origin
+</li>
+<li>☐ Open PR
+</li>
+<li>☐ Merge PR
+</li>
+<li>☐ Delete branch
+</li>
+</ul>
+<h2 id="step-353">Key GitHub Desktop buttons you’ll use constantly:</h2>
+<ul>
+<li>Fetch origin (check for updates)
+</li>
+<li>Pull origin (download updates if available)
+</li>
+<li>Push origin (upload your commits)
+</li>
+<li>Create Pull Request
+</li>
+</ul>
+<p class="outcome"><strong>Expected outcome</strong>Your repo history becomes a clean sequence of small, understandable decisions.</p>
+<h2 id="step-361">Week 3-4: Checkpoint</h2>
+<p class="hint"><img class="prompt-icon" src="images/prompt.png" alt="">Create your own prompts now using the above examples to assist you further!</p>
+<h2 id="step-363">Self-assessment checklist:</h2>
+<ul>
+<li>☐ I can branch, commit, push, and open a PR without guessing.
+</li>
+<li>☐ I can explain the difference between local changes and GitHub changes.
+</li>
+<li>☐ I can undo a small mistake (unstage, amend, revert).
+</li>
+<li>☐ I know what must never go in git (data, secrets, internal endpoints).
+</li>
+</ul>
+<h2 id="step-368">Decision:</h2>
+<ul>
+<li>YES ✓: request the first real project repo.
+</li>
+<li>NO ❌: keep practicing in the sandbox for 1-2 more weeks.
+</li>
+</ul>
+</div>
+<nav class="pager" aria-label="Adjacent chapters"><a href="practice.html">← Clone and make a first commit</a><a class="button" rel="next" href="project.html">Start a real project →</a>
+</nav>
+</article>
+</main>
+<footer>
+<div class="wrap foot"><span>Hitchhiker’s Guide to GitHub for DHQP</span><a href="#reading">Back to content ↑</a>
+</div>
+</footer>
+</body></html>

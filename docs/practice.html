@@ -2,67 +2,199 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="A beginner’s field guide to GitHub Desktop, from choosing a repository to sharing a reviewed change.">
-<meta name="theme-color" content="#143c37">
-<title>Practice Git basics · GitHub Field Guide</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clone and make a first commit · DHQP GitHub Field Guide</title>
 <link rel="stylesheet" href="guide.css">
 </head>
-<body><a class="skip" href="#task">Skip to content</a>
+<body>
+<a class="skip" href="#reading">Skip to content</a>
 <header>
 <div class="wrap bar"><a class="brand" href="index.html"><span class="mark" aria-hidden="true">⑂</span> GitHub Field Guide</a>
-<nav aria-label="Primary"><a href="index.html">Learning path</a><a href="reference.html">Quick reference</a>
+<nav aria-label="Guide"><a href="index.html#contents">Contents</a><a href="reference.html">Quick reference</a><a href="help.html">Help</a>
 </nav>
 </div>
 </header>
-<main id="main" tabindex="-1" class="wrap lessonlayout">
-<nav class="rail" aria-label="Lessons">
-<h2>Learning path</h2>
-<ol>
-<li><a href="choose.html"><span aria-hidden="true">01</span>Choose a repository</a>
-</li>
-<li><a href="setup.html"><span aria-hidden="true">02</span>Set up GitHub Desktop</a>
-</li>
-<li><a aria-current="page" href="practice.html"><span aria-hidden="true">03</span>Practice Git basics</a>
-</li>
-<li><a href="project.html"><span aria-hidden="true">04</span>Start a project</a>
-</li>
-<li><a href="collaborate.html"><span aria-hidden="true">05</span>Collaborate on a change</a>
-</li>
-<li><a href="help.html"><span aria-hidden="true">06</span>Get help and recover</a>
-</li>
-</ol><a class="side-ref" href="reference.html">Quick reference ↗</a>
+<main class="wrap reader">
+<aside class="sidebar"><a href="index.html#contents">← All chapters</a>
+<nav aria-label="On this page">
+<h2>In this chapter</h2>
+<ul>
+<li><a href="#step-159">Week 1–2: Day 1 (Clone) with GitHub Desktop steps</a></li>
+<li><a href="#step-167">Day 1: Clone your repository (GitHub Desktop)</a></li>
+<li><a href="#step-181">Week 1–2: Day 2 (First commit) with GitHub Desktop steps</a></li>
+<li><a href="#step-192">Day 2: First commit (GitHub Desktop)</a></li>
+<li><a href="#step-194">Create these files (Windows paths shown):</a></li>
+<li><a href="#step-197">README.md (EXAMPLE GENERAL TEMPLATE):</a></li>
+<li><a href="#step-251">Commit using GitHub Desktop</a></li></ul>
 </nav>
-<article class="lesson" id="task" tabindex="-1">
-<p class="kicker">Field guide <span>/</span> Task 03 of 06</p>
-<h1>Practice Git basics</h1>
-<p class="intro">Follow one sentence from your editor to a pull request. Use your sandbox, not a team’s working branch.</p>
-<div class="body">
-<ol>
-<li><strong>Sync first.</strong> Select the default branch. Click <strong>Fetch origin</strong>, then <strong>Pull origin</strong> if offered. Origin is the GitHub copy that Desktop knows about.</li>
-<li><strong>Make a branch.</strong> Choose <strong>Current branch → New branch</strong>. Start from the default branch and name it <code>docs/first-note</code>. Click <strong>Create branch</strong>.</li>
-<li><strong>Edit locally.</strong> In the cloned folder, open the README, add the line below after the existing text, and save. Don’t replace existing notices or metadata.<pre><code>Practice note: I can track a change.</code></pre>
-</li>
-<li><strong>Commit.</strong> In Desktop’s <strong>Changes</strong> tab, select the README, inspect the added line, and enter <code>docs: add first practice note</code> as the summary. Click <strong>Commit to docs/first-note</strong>. Look in <strong>History</strong>: the commit is local so far.</li>
-<li><strong>Share the branch.</strong> Click <strong>Publish branch</strong> the first time, or <strong>Push origin</strong> for later commits. On GitHub, select your branch to find the sentence; the default branch still looks the same.</li>
-<li><strong>Open a pull request (PR).</strong> Choose <strong>Preview Pull Request</strong> or <strong>Create Pull Request</strong> in Desktop. In the browser, check <strong>base</strong> = your default branch and <strong>compare</strong> = <code>docs/first-note</code>. Describe the change, create the PR, and inspect <strong>Files changed</strong>.</li>
-<li><strong>Finish the loop.</strong> If you can merge in this sandbox and its review requirements are met, merge the PR, then delete the merged topic branch on GitHub. Otherwise leave it for the reviewer. After merge, switch Desktop back to the default branch, fetch and pull.</li>
-</ol>
-<details>
-<summary>Practice again with a SAS file</summary>
-<p>On a fresh branch, create <code>analysis/hello-sas.sas</code> containing only <code>%put Hello from the sandbox;</code>. Repeat the loop with <code>feat: add SAS greeting</code>. You can practice tracking the file without installing SAS.</p>
+</aside>
+<article class="lesson" id="reading" tabindex="-1"><p class="kicker">Days 1–2</p>
+<h1>Clone and make a first commit</h1>
+<details class="mobile-index">
+<summary>In this chapter</summary>
+<ul>
+<li><a href="#step-159">Week 1–2: Day 1 (Clone) with GitHub Desktop steps</a></li>
+<li><a href="#step-167">Day 1: Clone your repository (GitHub Desktop)</a></li>
+<li><a href="#step-181">Week 1–2: Day 2 (First commit) with GitHub Desktop steps</a></li>
+<li><a href="#step-192">Day 2: First commit (GitHub Desktop)</a></li>
+<li><a href="#step-194">Create these files (Windows paths shown):</a></li>
+<li><a href="#step-197">README.md (EXAMPLE GENERAL TEMPLATE):</a></li>
+<li><a href="#step-251">Commit using GitHub Desktop</a></li></ul>
 </details>
+<div class="body">
+<aside class="note">Work in your own sandbox. Where Jane’s example says <code>master</code>, use the actual default branch. Repository URLs containing YOUR_REPO_NAME or github.example are placeholders; copy your own URL from GitHub’s Code menu.</aside>
+<h2 id="step-159">Week 1–2: Day 1 (Clone) with GitHub Desktop steps</h2>
+<details class="prompt">
+<summary><img class="prompt-icon" src="images/prompt.png" alt="">Suggested prompt</summary><pre>## CONTEXT
+I am following a guided tutorial on Github. This section explains how to clone a repository using Github Desktop. I am new to Github and plan to use it for converting SAS code to R or Python.
+## ASK
+- What does cloning mean in Github?
+- Provide a step-by-step guide for cloning a repository using Github Desktop
+- Share best practices for cloning a Github repository.</pre>
+</details>
+<h2 id="step-167">Day 1: Clone your repository (GitHub Desktop)</h2>
+<ol>
+<li>Open GitHub Desktop
+</li>
+<li>Go to File → Clone repository…
+</li>
+<li>Select your org repo: https://github.com/cdcent/YOUR_REPO_NAME
+</li>
+<li>Select local path (recommended): C:\Users\jane.doe\Documents\GitHub\
+<ul>
+<li>Create the GitHub folder, then select it
+</li>
+</ul>
+</li>
+<li>Click Clone
+</li>
+</ol>
+<h3>Expected outcome</h3>
+<ul>
+<li>The repository opens in GitHub Desktop
+</li>
+<li>Current branch shows your repository’s default branch. Jane’s example uses <code>master</code>; yours might be <code>main</code>.
+</li>
+<li>The Changes tab shows No local changes
+</li>
+</ul>
+<details>
+<summary>Advanced equivalent (optional, not required):</summary><pre><code>git clone https://github.example/cdc-epi/cdc-sas-sandbox-jane-doe.git
+# expected: repo downloads to your machine</code></pre>
+</details>
+<h2 id="step-181">Week 1–2: Day 2 (First commit) with GitHub Desktop steps</h2>
+<details class="prompt">
+<summary><img class="prompt-icon" src="images/prompt.png" alt="">Suggested prompt</summary><pre>## CONTEXT
+I am new to GitHub and currently learning the basics of version control. I want to understand how commits work in Git and Github, including their purpose and best practices. My goal is to use commits effectively when managing code changes for projects (e.g., converting SAS to R or Python)
+## ASK
+- What is a commit in Git/Github, and why is it important?
+- Explain the commit workflow (how to create, stage, and push commits)
+- Provide best practices for writing commit messages
+- Show an example of a good commit message</pre>
+</details>
+<h2 id="step-192">Day 2: First commit (GitHub Desktop)</h2>
+<p>Jane creates files using File Explorer, or VS Code. Then she commits using GitHub Desktop.</p>
+<h2 id="step-194">Create these files (Windows paths shown):</h2>
+<ul>
+<li>YOUR_REPO_NAME/analysis/hello-sas.sas
+</li>
+<li>YOUR_REPO_NAME/README.md
+</li>
+</ul>
+<h2 id="step-197">README.md (EXAMPLE GENERAL TEMPLATE):</h2>
+<pre><code># CDC SAS Sandbox (Jane Doe)
+Purpose: low-risk practice repo for learning git + GitHub workflows.
+A brief description of what this project does and who it’s for.
+---
+## Table of Contents
+- [About](#about)
+- [Features](#features)
+- Installation
+- Usage
+- Configuration and license
+- Contact
+---
+## About
+Provide a short summary of the project:
+- What problem does it solve?
+- Why is it useful?
+- Any key technologies used?
+
+---
+
+## Features
+- ✅ Feature 1
+- ✅ Feature 2
+- ✅ Feature 3
+---
+## Installation
+- List any dependencies (e.g., Python 3.10, Node.js, Docker)
+### Steps
+```bash
+# Clone the repository
+git clone https://github.com/username/project-name.git
+# Navigate to the project directory
+cd project-name
+# Install dependencies
+npm install   # or pip install -r requirements.txt
+```
+Visibility: Private (private-first learning)</code></pre>
+<h3>analysis/hello-sas.sas</h3>
+<pre><code>/* hello-sas.sas: minimal program for workflow practice */
+options nodate nonumber;
+data work.example;
+  length state $2;
+  input state $ rate;
+  datalines;
+CA 1.2
+NY 0.9
+TX 1.1
+;
+run;
+proc means data=work.example mean;
+  var rate;
+run;</code></pre>
+<h2 id="step-251">Commit using GitHub Desktop</h2>
+<ol>
+<li>Open GitHub Desktop → select the repo
+</li>
+<li>Click the Changes tab
+</li>
+<li>Confirm both files appear as changes
+</li>
+<li>In the bottom-left commit box:
+<ul>
+<li>Summary: docs: add sandbox README and hello SAS program
+</li>
+<li>Description (optional): First practice commit in private sandbox
+</li>
+</ul>
+</li>
+<li>Click Commit to master
+</li>
+<li>Click Push origin
+</li>
+</ol>
+<h3>Expected outcome</h3>
+<ul>
+<li>The History tab shows your new commit
+</li>
+<li>After pushing, GitHub Desktop shows “Everything up-to-date”
+</li>
+<li>GitHub (web) shows the README and SAS file in the repo
+<ul>
+<li>GitHub ENT (web) = https://github.com/cdcent/YOUR_REPO_NAME
+</li>
+</ul>
+</li>
+</ul>
 </div>
-<section class="outcome">
-<h2>Expected outcome</h2>
-<p>History shows your commit and the PR shows only the intended change. After a merge and pull, your local default branch contains the sentence.</p>
-</section>
-<nav class="pager" aria-label="Continue learning"><a href="setup.html">← Previous task</a><a class="button" href="project.html">Start a project →</a>
+<nav class="pager" aria-label="Adjacent chapters"><a href="setup.html">← Set up GitHub Desktop</a><a class="button" rel="next" href="branch.html">Branch, open a PR and repeat →</a>
 </nav>
 </article>
 </main>
 <footer>
-<div class="wrap foot"><span>Hitchhiker’s Guide to GitHub</span><a href="#main">Back to content ↑</a>
+<div class="wrap foot"><span>Hitchhiker’s Guide to GitHub for DHQP</span><a href="#reading">Back to content ↑</a>
 </div>
 </footer>
 </body></html>

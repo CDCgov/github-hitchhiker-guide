@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Step-by-step roadmap · DHQP GitHub Field Guide</title>
+<link rel="stylesheet" href="guide.css">
+</head>
+<body>
+<a class="skip" href="#reading">Skip to content</a>
+<header>
+<div class="wrap bar"><a class="brand" href="index.html"><span class="mark" aria-hidden="true">⑂</span> GitHub Field Guide</a>
+<nav aria-label="Guide"><a href="index.html#contents">Contents</a><a href="reference.html">Quick reference</a><a href="help.html">Help</a>
+</nav>
+</div>
+</header>
+<main class="wrap reader">
+<aside class="sidebar"><a href="index.html#contents">← All chapters</a>
+</aside>
+<article class="lesson" id="reading" tabindex="-1"><p class="kicker">Field reference</p>
+<h1>Step-by-step roadmap</h1>
+<div class="body"><p>Follow Jane’s route from tracking SAS scripts to collaborating on a reviewed release. At each checkpoint, repeat the previous phase or continue when you are ready.</p>
+<section>
+<h2>Start: a SAS project</h2>
+<ul>
+<li>START: CDC employee needing GitHub for SAS projects</li>
+<li>Examples: analysis scripts, methods documentation and quality checks.</li>
+</ul>
+<a href="access.html">Read the chapter: Meet Jane and get access</a>
+</section>
+<section>
+<h2>Create an account</h2>
+<ul>
+<li><a href="https://github.com/">Create a GitHub account</a> with your work email.</li>
+<li>Set username (example: jane-doe-cdc); this is your GitHub handle</li>
+<li>Enable 2FA (2-Factor Authentication)</li>
+</ul>
+<a href="access.html">Read the chapter: Meet Jane and get access</a>
+</section>
+<section>
+<h2>Request Enterprise access</h2>
+<ul>
+<li>Confirm your project’s SHARE IT README format and placement.</li>
+<li>Request a <a href="https://servicedesk.cdc.gov/esc?id=sc_cat_item&amp;sys_id=ca066a881b11f8102954873fe54bcb4a">GitHub Enterprise Cloud Sign Up </a></li>
+<li>Read the <a href="https://newcloud-cdc.msappproxy.net/cloud/github/">CDC GitHub Enterprise Cloud page</a></li>
+<li>Read <a href="https://newcloud-cdc.msappproxy.net/cloud/github/#governance">CDC GitHub Enterprise Cloud governance guidance</a> (CDC sign-in).</li>
+<li>Create a descriptive repo name (example: jane-doe-learning-sandbox)</li>
+<li>Create the README using the <a href="https://cdc.sharepoint.com/sites/ncezid-data-support/SitePages/NCEZID-README-Code-Generator-Tool.aspx">NCEZID README Code Generator</a> (CDC SharePoint sign-in).</li>
+</ul>
+<a href="access.html">Read the chapter: Meet Jane and get access</a>
+</section>
+<section>
+<h2>Phase 1 · Learn in a sandbox (2–4 weeks)</h2>
+<ul>
+<li>Use CDC or HHS approved chatbot AIs to help you with your learning</li>
+<li>Link your local folder to your online GitHub repo</li>
+<li>Make commits with clear messages</li>
+<li>Create branches (type/description)</li>
+<li>Open at least 1 practice Pull Request (even if solo) in CDC ENT</li>
+<li>Learn .gitignore basics</li>
+<li>Find a work colleague or team member to share your experience with.</li>
+</ul>
+<a href="practice.html">Read the chapter: Clone and make a first commit</a>
+</section>
+<section>
+<h2>Checkpoint · Ready for your own work?</h2>
+<ul>
+<li>Ready? Request your first work repo.</li>
+<li>Not yet? Repeat Phase 1 for one or two weeks, using suggested prompts for practice.</li>
+</ul>
+<a href="branch.html">Read the chapter: Branch, open a PR and repeat</a>
+</section>
+<section>
+<h2>Request a private work repository</h2>
+<ul>
+<li>Example: <code>hai-rates-10-states</code></li>
+<li>Confirm your project’s SHARE IT README format and placement.</li>
+</ul>
+<a href="project.html">Read the chapter: Start a real project</a>
+</section>
+<section>
+<h2>Phase 2 · Individual work (1–3 projects over 2–3 months)</h2>
+<ul>
+<li>Continue to use CDC or HHS chatbot AIs to help you with your learning</li>
+<li>Use feature branches (feat/*, fix/*, docs/*)</li>
+<li>Use Pull Requests (PRs) to document decisions</li>
+<li>Keep data OUT of git/github (use approved storage)</li>
+<li>Add README + run instructions</li>
+<li>Tag releases for milestones (v0.1, v1.0)</li>
+</ul>
+<a href="habits.html">Read the chapter: Build a feature and review it solo</a>
+</section>
+<section>
+<h2>Decision · Continue solo or join a team?</h2>
+<ul>
+<li>Join a team: request contributor access to an existing project or agree on a new shared repo.</li>
+<li>Continue solo: keep using branches and PRs on individual projects.</li>
+</ul>
+<a href="collaborate.html">Read the chapter: Invite a collaborator</a>
+</section>
+<section>
+<h2>Join or start a team project</h2>
+<ul>
+<li>Option A   Join existing repo as contributor (request repo owner to add you)</li>
+<li>Option B   Start a new repo for your team with clear role-based access rights</li>
+<li>Recommended: Add roles to README.md and keep updated</li>
+<li>Suggested Roles:</li>
+<li>Owner   Admin rights (1–2 people max)</li>
+<li>Team Lead   Maintainer rights</li>
+<li>Developers   Write rights</li>
+<li>QA/Validation &amp; PM   Triage rights</li>
+<li>Stakeholders   Read rights</li>
+</ul>
+<aside class="note">These roles and counts are examples from Jane’s team, not organization-wide permission rules.</aside>
+<a href="team.html">Read the chapter: Join a team project</a>
+</section>
+<section>
+<h2>A team repository layout</h2>
+<ul>
+<li>README.md</li>
+<li>docs/ (methods, decisions, release checklist)</li>
+<li>src/ (reusable SAS macros)</li>
+<li>analysis/ (project SAS programs)</li>
+<li>outputs/ (generated; not raw data)</li>
+<li>.github/ (PR templates, workflows)</li>
+</ul>
+<a href="project.html">Read the chapter: Start a real project</a>
+</section>
+<section>
+<h2>Phase 3 · Collaboration (ongoing)</h2>
+<ul>
+<li>Use PR reviews (at least 1 reviewer)</li>
+<li>Resolve code conflicts</li>
+<li>Use issues for tasks + decisions</li>
+<li>Protect master branch (no direct pushes)</li>
+<li>Document decisions in PRs</li>
+</ul>
+<aside class="note">Use the receiving repository’s actual review and branch settings.</aside>
+<a href="collaborate.html">Read the chapter: Invite a collaborator</a>
+</section>
+<section>
+<h2>Phase 4 · Optional advanced skills (6+ months)</h2>
+<ul>
+<li>Scenario A: External contribution (fork workflow)</li>
+<li>Scenario B: Managing team repository</li>
+<li>Scenario C: GitHub Actions automation</li>
+</ul>
+<p>Contribute through a fork and pull request, manage repository permissions, or use GitHub Actions to automate checks.</p>
+<a href="advanced.html">Read the chapter: Work in VS Code</a>
+</section>
+<section>
+<h2>What confidence looks like</h2>
+<ul>
+<li>Branch/commit/PR/review/merge</li>
+<li>Explain history (who changed what, when, and why)</li>
+<li>Keep sensitive data out of repos</li>
+<li>Publish safely when approved (often for publication)</li>
+</ul>
+<a href="checklist.html">Read the chapter: Readiness checklist</a>
+</section>
+</div>
+<nav class="pager" aria-label="Adjacent chapters"><a href="advanced.html">← Work in VS Code</a><a class="button" rel="next" href="reference.html">Quick reference commands →</a>
+</nav>
+</article>
+</main>
+<footer>
+<div class="wrap foot"><span>Hitchhiker’s Guide to GitHub for DHQP</span><a href="#reading">Back to content ↑</a>
+</div>
+</footer>
+</body></html>

@@ -2,70 +2,74 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="A beginner’s field guide to GitHub Desktop, from choosing a repository to sharing a reviewed change.">
-<meta name="theme-color" content="#143c37">
-<title>Set up GitHub Desktop · GitHub Field Guide</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Set up GitHub Desktop · DHQP GitHub Field Guide</title>
 <link rel="stylesheet" href="guide.css">
 </head>
-<body><a class="skip" href="#task">Skip to content</a>
+<body>
+<a class="skip" href="#reading">Skip to content</a>
 <header>
 <div class="wrap bar"><a class="brand" href="index.html"><span class="mark" aria-hidden="true">⑂</span> GitHub Field Guide</a>
-<nav aria-label="Primary"><a href="index.html">Learning path</a><a href="reference.html">Quick reference</a>
+<nav aria-label="Guide"><a href="index.html#contents">Contents</a><a href="reference.html">Quick reference</a><a href="help.html">Help</a>
 </nav>
 </div>
 </header>
-<main id="main" tabindex="-1" class="wrap lessonlayout">
-<nav class="rail" aria-label="Lessons">
-<h2>Learning path</h2>
-<ol>
-<li><a href="choose.html"><span aria-hidden="true">01</span>Choose a repository</a>
-</li>
-<li><a aria-current="page" href="setup.html"><span aria-hidden="true">02</span>Set up GitHub Desktop</a>
-</li>
-<li><a href="practice.html"><span aria-hidden="true">03</span>Practice Git basics</a>
-</li>
-<li><a href="project.html"><span aria-hidden="true">04</span>Start a project</a>
-</li>
-<li><a href="collaborate.html"><span aria-hidden="true">05</span>Collaborate on a change</a>
-</li>
-<li><a href="help.html"><span aria-hidden="true">06</span>Get help and recover</a>
-</li>
-</ol><a class="side-ref" href="reference.html">Quick reference ↗</a>
+<main class="wrap reader">
+<aside class="sidebar"><a href="index.html#contents">← All chapters</a>
+<nav aria-label="On this page">
+<h2>In this chapter</h2>
+<ul>
+<li><a href="#step-157">Week 1-2: Learning Phase</a></li></ul>
 </nav>
-<article class="lesson" id="task" tabindex="-1">
-<p class="kicker">Field guide <span>/</span> Task 02 of 06</p>
+</aside>
+<article class="lesson" id="reading" tabindex="-1"><p class="kicker">Week 1</p>
 <h1>Set up GitHub Desktop</h1>
-<p class="intro">Bring one repository onto your computer. You won’t need the command line.</p>
-<div class="body">
-<h2>Install and sign in</h2>
-<ol>
-<li>On Windows, install <a href="https://desktop.github.com/download/">GitHub Desktop</a> using your normal software installation route. If installation is managed, ask your support team.</li>
-<li>Open <strong>File → Options → Accounts</strong> and sign in to the account that can see your practice repo. Complete the browser sign-in and return to Desktop.</li>
-<li>Under <strong>Options → Git</strong>, check the name and email that will appear on your commits. Choose an identity appropriate for the project.</li>
-</ol>
-<h2>Clone once</h2>
-<ol>
-<li>Choose <strong>File → Clone repository</strong>. Select the practice repo. If you cannot find it in the list, copy its HTTPS address from the repo’s <strong>Code</strong> menu and use the <strong>URL</strong> tab.</li>
-<li>Choose an empty local destination for this repo, such as <code>Documents/GitHub/trail-notes</code>. Click <strong>Clone</strong>.</li>
-<li>Read the top bar: <strong>Current repository</strong> should match your practice repo. Under <strong>Current branch</strong>, note the default branch name. The guide uses both <code>main</code> and <code>master</code>; use the name you actually see.</li>
-<li>Choose <strong>Repository → Show in Explorer</strong> and find the README. This folder, not the web page, is where you edit.</li>
-</ol>
-<details>
-<summary>Optional: set up an editor</summary>
-<p>A plain text editor works. For <a href="https://code.visualstudio.com/download">Visual Studio Code</a>, choose it under <strong>File → Options → Integrations → External editor</strong>, then use <strong>Repository → Open in Visual Studio Code</strong>.</p>
+<details class="mobile-index">
+<summary>In this chapter</summary>
+<ul>
+<li><a href="#step-157">Week 1-2: Learning Phase</a></li></ul>
 </details>
+<div class="body"><p><strong>Action 3: Install Desktop and choose an editor.</strong> Jane is on a CDC-managed Windows laptop. She uses GitHub Desktop so she can learn the workflow without memorizing git commands on day one.</p>
+<ol>
+<li>Install GitHub Desktop (<a href="https://desktop.github.com/download/">https://desktop.github.com/download/</a>).
+</li>
+<li>Open GitHub Desktop and sign in with your work GitHub account (jane-doe).
+</li>
+<li>Set your default local repo location (recommended):
+<ul>
+<li>This is your local folder that you want to start version control tracking and keeping synced with the online repo.
+</li>
+<li>C:\Users\jane.doe\Documents\GitHub\
+</li>
+</ul>
+</li>
+<li>Confirm your commit identity in GitHub Desktop:
+<ul>
+<li>In File → Options → Git, confirm the name and email you want associated with your commits.
+</li>
+</ul>
+</li>
+</ol>
+<p class="outcome"><strong>Expected outcome</strong>Desktop shows the correct account and commit identity.</p>
+<details>
+<summary>Advanced users (recommended later): VS Code integration</summary><p>If you’re comfortable, download Visual Studio Code Editor (<a href="https://code.visualstudio.com/download">https://code.visualstudio.com/download</a>)  as your editor (best for seeing all the contents of your folder, editing files, changes made, conflict resolution, source control workflows, and much more):</p>
+<ol>
+<li>In GitHub Desktop: File → Options → Integrations
+</li>
+<li>Set External editor to Visual Studio Code
+</li>
+</ol>
+<p class="outcome"><strong>Expected outcome</strong>Editing files in VS Code you will see those changes in GitHub Desktop. The modified files will be in your local folder until you “push” the changes to the GitHub repo.</p>
+</details>
+<h2 id="step-157">Week 1-2: Learning Phase</h2>
+<p class="hint"><img class="prompt-icon" src="images/prompt.png" alt="">Recommended: Watch for the chat icon—it will provide suggested prompts you can use.<br>For additional help, visit <a href="https://m365.cloud.microsoft/chat">https://m365.cloud.microsoft/chat</a>  (CDC AI chatbot; work sign-in) to guide you through the next steps. You can ask clarifying questions or even copy and paste specific sections from this document into the chatbot and request assistance!</p>
 </div>
-<section class="outcome">
-<h2>Expected outcome</h2>
-<p>The repo opens in Desktop, Changes shows no local changes, and you can find the same README on disk and on GitHub.</p>
-</section>
-<nav class="pager" aria-label="Continue learning"><a href="choose.html">← Previous task</a><a class="button" href="practice.html">Practice Git basics →</a>
+<nav class="pager" aria-label="Adjacent chapters"><a href="access.html">← Meet Jane and get access</a><a class="button" rel="next" href="practice.html">Clone and make a first commit →</a>
 </nav>
 </article>
 </main>
 <footer>
-<div class="wrap foot"><span>Hitchhiker’s Guide to GitHub</span><a href="#main">Back to content ↑</a>
+<div class="wrap foot"><span>Hitchhiker’s Guide to GitHub for DHQP</span><a href="#reading">Back to content ↑</a>
 </div>
 </footer>
 </body></html>

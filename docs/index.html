@@ -2,26 +2,24 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="A beginner’s field guide to GitHub Desktop, from choosing a repository to sharing a reviewed change.">
-<meta name="theme-color" content="#143c37">
-<title>The Hitchhiker’s Guide to GitHub · GitHub Field Guide</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Hitchhiker’s Guide to GitHub · DHQP GitHub Field Guide</title>
 <link rel="stylesheet" href="guide.css">
 </head>
-<body><a class="skip" href="#main">Skip to content</a>
+<body>
+<a class="skip" href="#reading">Skip to content</a>
 <header>
 <div class="wrap bar"><a class="brand" href="index.html"><span class="mark" aria-hidden="true">⑂</span> GitHub Field Guide</a>
-<nav aria-label="Primary"><a aria-current="page" href="index.html">Learning path</a><a href="reference.html">Quick reference</a>
+<nav aria-label="Guide"><a href="index.html#contents">Contents</a><a href="reference.html">Quick reference</a><a href="help.html">Help</a>
 </nav>
 </div>
 </header>
-<main id="main" tabindex="-1" class="wrap">
+<main id="reading" tabindex="-1" class="wrap">
 <section class="hero">
-<div class="herotext">
-<p class="kicker light">GitHub Desktop / Beginner’s field guide</p>
-<h1>The Hitchhiker’s<br>Guide to <em>GitHub.</em>
-</h1>
-<p class="lede">Go from a folder full of “final” files to a project you can track, explain and share. One small change at a time.</p><a class="button lime" href="choose.html">Start the learning path <span aria-hidden="true">→</span></a>
+<div class="herotext"><p class="kicker light">DHQP / GitHub Desktop for Windows</p>
+<h1>The Hitchhiker’s<br>Guide to <em>GitHub.</em></h1>
+<p class="lede">Jane is a SAS analyst with a folder full of “final” files. Follow her from a first private sandbox to a code release her team can explain.</p>
+<a class="button lime" href="choose.html">Start the guide →</a>
 </div>
 <figure class="map" aria-label="A practice branch splits from the default branch, receives an edit, and merges back.">
 <div class="maphead"><span>WORKFLOW MAP</span>
@@ -35,39 +33,46 @@
 <figcaption>One change, from branch to merge.</figcaption>
 </figure>
 </section>
-<section class="path" aria-labelledby="route">
-<div class="sectionhead">
-<div>
-<p class="kicker">The learning path</p>
-<h2 id="route">Your route through GitHub</h2>
-</div><span class="counter">6 tasks · Windows / Desktop</span>
+<section id="contents" class="path">
+<h2>Inside the guide</h2><p>Read in order, or jump to the step you need.</p>
+<div class="bookgrid">
+<section class="tocgroup">
+<h3>Getting started</h3>
+<ul>
+<li><a href="choose.html"><small>Before you start</small> Choose a repository</a></li>
+<li><a href="access.html"><small>Week 1</small> Meet Jane and get access</a></li>
+<li><a href="setup.html"><small>Week 1</small> Set up GitHub Desktop</a></li></ul>
+</section>
+<section class="tocgroup">
+<h3>Practice and project work</h3>
+<ul>
+<li><a href="practice.html"><small>Days 1–2</small> Clone and make a first commit</a></li>
+<li><a href="branch.html"><small>Days 3–10</small> Branch, open a PR and repeat</a></li>
+<li><a href="project.html"><small>Month 2</small> Start a real project</a></li>
+<li><a href="habits.html"><small>Weeks 5–6</small> Build a feature and review it solo</a></li></ul>
+</section>
+<section class="tocgroup">
+<h3>Working with others</h3>
+<ul>
+<li><a href="collaborate.html"><small>Month 3</small> Invite a collaborator</a></li>
+<li><a href="conflict.html"><small>Month 4</small> Resolve a merge conflict</a></li>
+<li><a href="team.html"><small>Month 5</small> Join a team project</a></li>
+<li><a href="release.html"><small>Month 6</small> Prepare a reviewed release</a></li>
+<li><a href="advanced.html"><small>Month 7+ · Optional</small> Work in VS Code</a></li></ul>
+</section>
+<section class="tocgroup">
+<h3>Roadmap and references</h3>
+<ul>
+<li><a href="roadmap.html"><small>Field reference</small> Step-by-step roadmap</a></li>
+<li><a href="reference.html"><small>Field reference</small> Quick reference commands</a></li>
+<li><a href="checklist.html"><small>Field reference</small> Readiness checklist</a></li>
+<li><a href="help.html"><small>Field reference</small> Get help and recover</a></li></ul>
+</section>
 </div>
-<div class="cards"><a class="card" href="choose.html"><span class="cardtop"><span class="num">TASK 01</span><span aria-hidden="true">↗</span></span>
-<h3>Choose a repository</h3>
-<p>Match the audience to the place you work.</p></a>
-<a class="card" href="setup.html"><span class="cardtop"><span class="num">TASK 02</span><span aria-hidden="true">↗</span></span>
-<h3>Set up GitHub Desktop</h3>
-<p>Connect your account and clone a working copy.</p></a>
-<a class="card" href="practice.html"><span class="cardtop"><span class="num">TASK 03</span><span aria-hidden="true">↗</span></span>
-<h3>Practice Git basics</h3>
-<p>Make one edit, save its history and share it.</p></a>
-<a class="card" href="project.html"><span class="cardtop"><span class="num">TASK 04</span><span aria-hidden="true">↗</span></span>
-<h3>Start a project</h3>
-<p>Turn a practice workflow into a reusable project.</p></a>
-<a class="card" href="collaborate.html"><span class="cardtop"><span class="num">TASK 05</span><span aria-hidden="true">↗</span></span>
-<h3>Collaborate on a change</h3>
-<p>Use a pull request to review work together.</p></a>
-<a class="card" href="help.html"><span class="cardtop"><span class="num">TASK 06</span><span aria-hidden="true">↗</span></span>
-<h3>Get help and recover</h3>
-<p>Diagnose common snags without losing work.</p></a>
-</div>
-</section><a class="strip" href="reference.html">
-<div><strong>Quick reference</strong>
-<p>Desktop buttons, Git vocabulary and the daily loop.</p>
-</div><span aria-hidden="true">→</span></a>
+</section>
 </main>
 <footer>
-<div class="wrap foot"><span>Hitchhiker’s Guide to GitHub</span><a href="#main">Back to content ↑</a>
+<div class="wrap foot"><span>Hitchhiker’s Guide to GitHub for DHQP</span><a href="#reading">Back to content ↑</a>
 </div>
 </footer>
 </body></html>
