@@ -19,13 +19,8 @@
 <nav aria-label="On this page">
 <h2>In this chapter</h2>
 <ul>
-<li><a href="#step-159">Week 1–2: Day 1 (Clone) with GitHub Desktop steps</a></li>
-<li><a href="#step-167">Day 1: Clone your repository (GitHub Desktop)</a></li>
-<li><a href="#step-181">Week 1–2: Day 2 (First commit) with GitHub Desktop steps</a></li>
-<li><a href="#step-192">Day 2: First commit (GitHub Desktop)</a></li>
-<li><a href="#step-194">Create these files (Windows paths shown):</a></li>
-<li><a href="#step-197">README.md (EXAMPLE GENERAL TEMPLATE):</a></li>
-<li><a href="#step-251">Commit using GitHub Desktop</a></li></ul>
+<li><a href="#step-159">Day 1: Clone your repository</a></li>
+<li><a href="#step-181">Day 2: Make your first commit</a></li></ul>
 </nav>
 </aside>
 <article class="lesson" id="reading" tabindex="-1"><p class="kicker">Days 1–2</p>
@@ -33,17 +28,12 @@
 <details class="mobile-index">
 <summary>In this chapter</summary>
 <ul>
-<li><a href="#step-159">Week 1–2: Day 1 (Clone) with GitHub Desktop steps</a></li>
-<li><a href="#step-167">Day 1: Clone your repository (GitHub Desktop)</a></li>
-<li><a href="#step-181">Week 1–2: Day 2 (First commit) with GitHub Desktop steps</a></li>
-<li><a href="#step-192">Day 2: First commit (GitHub Desktop)</a></li>
-<li><a href="#step-194">Create these files (Windows paths shown):</a></li>
-<li><a href="#step-197">README.md (EXAMPLE GENERAL TEMPLATE):</a></li>
-<li><a href="#step-251">Commit using GitHub Desktop</a></li></ul>
+<li><a href="#step-159">Day 1: Clone your repository</a></li>
+<li><a href="#step-181">Day 2: Make your first commit</a></li></ul>
 </details>
 <div class="body">
 <aside class="note">Work in your own sandbox. Where Jane’s example says <code>master</code>, use the actual default branch. Repository URLs containing YOUR_REPO_NAME or github.example are placeholders; copy your own URL from GitHub’s Code menu.</aside>
-<h2 id="step-159">Week 1–2: Day 1 (Clone) with GitHub Desktop steps</h2>
+<h2 id="step-159"><span id="step-167">Day 1: Clone your repository</span></h2>
 <details class="prompt">
 <summary><img class="prompt-icon" src="images/prompt.png" alt="">Suggested prompt</summary><pre>## CONTEXT
 I am following a guided tutorial on Github. This section explains how to clone a repository using Github Desktop. I am new to Github and plan to use it for converting SAS code to R or Python.
@@ -52,7 +42,6 @@ I am following a guided tutorial on Github. This section explains how to clone a
 - Provide a step-by-step guide for cloning a repository using Github Desktop
 - Share best practices for cloning a Github repository.</pre>
 </details>
-<h2 id="step-167">Day 1: Clone your repository (GitHub Desktop)</h2>
 <ol>
 <li>Open GitHub Desktop
 </li>
@@ -82,7 +71,7 @@ I am following a guided tutorial on Github. This section explains how to clone a
 <summary>Advanced equivalent (optional, not required):</summary><pre><code>git clone https://github.example/cdc-epi/cdc-sas-sandbox-jane-doe.git
 # expected: repo downloads to your machine</code></pre>
 </details>
-<h2 id="step-181">Week 1–2: Day 2 (First commit) with GitHub Desktop steps</h2>
+<h2 id="step-181"><span id="step-192">Day 2: Make your first commit</span></h2>
 <details class="prompt">
 <summary><img class="prompt-icon" src="images/prompt.png" alt="">Suggested prompt</summary><pre>## CONTEXT
 I am new to GitHub and currently learning the basics of version control. I want to understand how commits work in Git and Github, including their purpose and best practices. My goal is to use commits effectively when managing code changes for projects (e.g., converting SAS to R or Python)
@@ -92,16 +81,14 @@ I am new to GitHub and currently learning the basics of version control. I want 
 - Provide best practices for writing commit messages
 - Show an example of a good commit message</pre>
 </details>
-<h2 id="step-192">Day 2: First commit (GitHub Desktop)</h2>
-<p>Jane creates files using File Explorer, or VS Code. Then she commits using GitHub Desktop.</p>
-<h2 id="step-194">Create these files (Windows paths shown):</h2>
-<ul>
-<li>YOUR_REPO_NAME/analysis/hello-sas.sas
-</li>
-<li>YOUR_REPO_NAME/README.md
-</li>
-</ul>
-<h2 id="step-197">README.md (EXAMPLE GENERAL TEMPLATE):</h2>
+<p>Jane saves two small changes in her cloned practice repo. You only need a text editor and GitHub Desktop: no package installation or SAS execution is needed.</p>
+<ol id="step-194">
+<li>Open <code>README.md</code> in your cloned folder (create it if needed). Add a sentence after any existing text, such as <em>This sandbox tracks my practice SAS code.</em> Save the file.</li>
+<li>Create an <code>analysis</code> folder if needed. Inside it, save <code>hello-sas.sas</code> with the sample below.</li>
+</ol>
+<details id="step-197">
+<summary>See Jane’s full example README</summary>
+<p>This is a template for a larger project. Its installation commands are examples, not steps for this exercise.</p>
 <pre><code># CDC SAS Sandbox (Jane Doe)
 Purpose: low-risk practice repo for learning git + GitHub workflows.
 A brief description of what this project does and who it’s for.
@@ -139,7 +126,9 @@ cd project-name
 npm install   # or pip install -r requirements.txt
 ```
 Visibility: Private (private-first learning)</code></pre>
-<h3>analysis/hello-sas.sas</h3>
+</details>
+<details>
+<summary>Sample to save in analysis/hello-sas.sas</summary>
 <pre><code>/* hello-sas.sas: minimal program for workflow practice */
 options nodate nonumber;
 data work.example;
@@ -154,7 +143,8 @@ run;
 proc means data=work.example mean;
   var rate;
 run;</code></pre>
-<h2 id="step-251">Commit using GitHub Desktop</h2>
+</details>
+<h3 id="step-251">Commit and push both files</h3>
 <ol>
 <li>Open GitHub Desktop → select the repo
 </li>
@@ -170,7 +160,7 @@ run;</code></pre>
 </li>
 </ul>
 </li>
-<li>Click Commit to master
+<li>Click <strong>Commit to [your branch]</strong>. Jane’s button says <strong>Commit to master</strong>; yours may say <strong>Commit to main</strong>.
 </li>
 <li>Click Push origin
 </li>

@@ -731,3 +731,13 @@ summary {
   .reader { display: block; }
   .sidebar, .mobile-index { display: none; }
 }
+
+.start-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .75rem 1.25rem;
+}
+.start-links a:not(.button) { color: #edf4df; padding-block: .5rem; }
+.screen-action { padding: .85rem 1rem; border-bottom: 1px solid var(--line); }
+.screen-action a { display: inline-block; }

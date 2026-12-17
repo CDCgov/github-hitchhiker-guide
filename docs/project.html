@@ -20,7 +20,7 @@
 <h2>In this chapter</h2>
 <ul>
 <li><a href="#step-373">Supervisor request dialogue</a></li>
-<li><a href="#step-377">SHARE IT README metadata: the guide’s example</a></li>
+<li><a href="#step-377">Prepare the README metadata</a></li>
 <li><a href="#step-389">Project structure visualization (example)</a></li>
 <li><a href="#step-407">.gitignore file example</a></li></ul>
 </nav>
@@ -31,7 +31,7 @@
 <summary>In this chapter</summary>
 <ul>
 <li><a href="#step-373">Supervisor request dialogue</a></li>
-<li><a href="#step-377">SHARE IT README metadata: the guide’s example</a></li>
+<li><a href="#step-377">Prepare the README metadata</a></li>
 <li><a href="#step-389">Project structure visualization (example)</a></li>
 <li><a href="#step-407">.gitignore file example</a></li></ul>
 </details>
@@ -40,9 +40,12 @@
 <blockquote>Dr. Smith: &quot;Jane, can you run the Hospital Acquired Infection (HAI) rates across 10 states and document the methods? We may submit this to a journal.&quot;</blockquote>
 <blockquote>Jane: &quot;Yes. I’ll put code and documentation in a private GitHub repo so it’s reproducible.&quot;</blockquote>
 <blockquote>Dr. Smith: &quot;Start private. We&#x27;ll discuss publishing if the journal requests it.&quot;</blockquote>
-<h2 id="step-377">SHARE IT README metadata: the guide’s example</h2>
-<p>The source says metadata may be scanned and made public, and variously describes the block as applying to private projects or all projects. Confirm the current scope and placement with your program.</p>
-<p>The guide illustrates putting a compliance block at the top of the README. Use the <a href="https://cdc.sharepoint.com/sites/ncezid-data-support/SitePages/NCEZID-README-Code-Generator-Tool.aspx">NCEZID README Code Generator</a> (CDC SharePoint sign-in) for the current template. The example below describes PHoeNIx, not Jane’s HAI project; do not copy another project’s contact or description as your own.</p>
+<h2 id="step-377">Prepare the README metadata</h2>
+<p>Use the <a href="https://cdc.sharepoint.com/sites/ncezid-data-support/SitePages/NCEZID-README-Code-Generator-Tool.aspx">NCEZID README Code Generator</a> (CDC SharePoint sign-in) for the current template.</p>
+<p>Confirm with your program whether the block applies and where to place it. The source guide shows it at the top of the README but gives different descriptions of its scope. Because metadata may be public, leave sensitive operational details, internal hostnames, data specifics and credentials out of your description.</p>
+<details>
+<summary>Reference example from a different project: PHoeNIx</summary>
+<p>This is not Jane’s HAI project. Use your own project’s contact and description.</p>
 <pre><code>SHARE IT Act Compliance
 Organization: CDC/NCEZID/DHQP/CEMB
 Contact email: [project contact]
@@ -50,7 +53,7 @@ Description: PHoeNIx (Portable Healthcare Nextgen Informatics pipeline) is a sta
 Languages: Python, Nextflow, Shell, Other
 Purpose of the SHARE IT Act:
 The SHARE IT Act is a federal law that says government agencies like CDC must be more transparent about the software we build using federal funds. CDC publishes a public list that describes what custom-developed software we’ve created. This helps other agencies know what exists so we’re not reinventing the wheel.</code></pre>
-<p>Important: because metadata may be public, write your Description so it is safe for external readers (no sensitive operational detail, no internal hostnames, no data specifics, no credentials).</p>
+</details>
 <p class="hint"><img class="prompt-icon" src="images/prompt.png" alt="">Recommend using Chat Bot to help you with these sections. Apply what you learned above about ## Context and ## Ask Prompting techniques.</p>
 <h2 id="step-389">Project structure visualization (example)</h2>
 <pre><code>hai-rates-10-states/
