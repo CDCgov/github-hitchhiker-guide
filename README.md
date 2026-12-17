@@ -1,4 +1,27 @@
-# CDCgov GitHub Organization Open Source Project Template
+# The Hitchhiker's Guide to GitHub
+
+**[Open the beginner guide](https://improved-waddle-okmnl63.pages.github.io/)** using a GitHub account with read access to this private CDC Enterprise repository.
+
+This guide is for analysts and other first-time GitHub users who want to replace a folder of "final" files with a project history they can explain. Using GitHub Desktop on Windows, you will take one small edit from your computer to a reviewed change on GitHub. No command line or SAS installation is needed for the Git exercises.
+
+## Learning path
+
+1. [Choose a repository](https://improved-waddle-okmnl63.pages.github.io/choose.html): decide who needs access and choose a practice repo.
+2. [Set up GitHub Desktop](https://improved-waddle-okmnl63.pages.github.io/setup.html): sign in, clone the repo, and find the working copy on your computer.
+3. [Practice Git basics](https://improved-waddle-okmnl63.pages.github.io/practice.html): edit a README on a branch, commit it, and open your first pull request.
+4. [Start a project](https://improved-waddle-okmnl63.pages.github.io/project.html): organize example code and document how someone else can check the result.
+5. [Collaborate on a change](https://improved-waddle-okmnl63.pages.github.io/collaborate.html): review a teammate's edit, respond to feedback, and sync after a merge.
+6. [Get help and recover](https://improved-waddle-okmnl63.pages.github.io/help.html): diagnose missing changes, access problems, or a blocked merge.
+
+Use the [quick reference](https://improved-waddle-okmnl63.pages.github.io/reference.html) when you need a Desktop button or Git term. The lessons use invented examples; optional terminal and team topics are separate from the beginner path. Repository-choice and SHARE IT examples are teaching material, not a substitute for current program guidance.
+
+## Where the guide lives
+
+You are in [cdcent/github-hitchhiker-guide](https://github.com/cdcent/github-hitchhiker-guide). The default branch, `main`, contains this introduction and the repository notices. GitHub Pages serves the HTML and CSS from the [`docs` folder on the `gh-pages` branch](https://github.com/cdcent/github-hitchhiker-guide/tree/gh-pages/docs), not from `main`. To suggest a correction, identify the lesson and step and see [Contributing](CONTRIBUTING.md).
+
+## CDC template and access information
+
+The following template material concerns repository creation and clearance; it is not a prerequisite for reading the guide.
 
 **Template for clearance: This project serves as a template to aid projects in starting up and moving through clearance procedures. To start, create a new repository and implement the required [open practices](open_practices.md), train on and agree to adhere to the organization's [rules of behavior](rules_of_behavior.md), and [send a request through the create repo form](https://forms.office.com/Pages/ResponsePage.aspx?id=aQjnnNtg_USr6NJ2cHf8j44WSiOI6uNOvdWse4I-C2NUNk43NzMwODJTRzA4NFpCUk1RRU83RTFNVi4u) using language from this template as a Guide.**
 
@@ -16,10 +39,6 @@
 * [Contribution Notice](CONTRIBUTING.md)
 * [Code of Conduct](code-of-conduct.md)
 
-## Overview
-
-Describe the purpose of your project. Add additional sections as necessary to help collaborators and potential collaborators understand and use your project.
-  
 ## Public Domain Standard Notice
 This repository constitutes a work of the United States Government and is not
 subject to domestic copyright protection under 17 USC § 105. This repository is in
