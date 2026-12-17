@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A beginner’s field guide to GitHub Desktop, from choosing a repository to sharing a reviewed change.">
+<meta name="theme-color" content="#143c37">
+<title>Practice Git basics · GitHub Field Guide</title>
+<link rel="stylesheet" href="guide.css">
+</head>
+<body><a class="skip" href="#task">Skip to content</a>
+<header>
+<div class="wrap bar"><a class="brand" href="index.html"><span class="mark" aria-hidden="true">⑂</span> GitHub Field Guide</a>
+<nav aria-label="Primary"><a href="index.html">Learning path</a><a href="reference.html">Quick reference</a>
+</nav>
+</div>
+</header>
+<main id="main" tabindex="-1" class="wrap lessonlayout">
+<nav class="rail" aria-label="Lessons">
+<h2>Learning path</h2>
+<ol>
+<li><a href="choose.html"><span aria-hidden="true">01</span>Choose a repository</a>
+</li>
+<li><a href="setup.html"><span aria-hidden="true">02</span>Set up GitHub Desktop</a>
+</li>
+<li><a aria-current="page" href="practice.html"><span aria-hidden="true">03</span>Practice Git basics</a>
+</li>
+<li><a href="project.html"><span aria-hidden="true">04</span>Start a project</a>
+</li>
+<li><a href="collaborate.html"><span aria-hidden="true">05</span>Collaborate on a change</a>
+</li>
+<li><a href="help.html"><span aria-hidden="true">06</span>Get help and recover</a>
+</li>
+</ol><a class="side-ref" href="reference.html">Quick reference ↗</a>
+</nav>
+<article class="lesson" id="task" tabindex="-1">
+<p class="kicker">Field guide <span>/</span> Task 03 of 06</p>
+<h1>Practice Git basics</h1>
+<p class="intro">Follow one sentence from your editor to a pull request. Use your sandbox, not a team’s working branch.</p>
+<div class="body">
+<ol>
+<li><strong>Sync first.</strong> Select the default branch. Click <strong>Fetch origin</strong>, then <strong>Pull origin</strong> if offered. Origin is the GitHub copy that Desktop knows about.</li>
+<li><strong>Make a branch.</strong> Choose <strong>Current branch → New branch</strong>. Start from the default branch and name it <code>docs/first-note</code>. Click <strong>Create branch</strong>.</li>
+<li><strong>Edit locally.</strong> In the cloned folder, open the README, add the line below after the existing text, and save. Don’t replace existing notices or metadata.<pre><code>Practice note: I can track a change.</code></pre>
+</li>
+<li><strong>Commit.</strong> In Desktop’s <strong>Changes</strong> tab, select the README, inspect the added line, and enter <code>docs: add first practice note</code> as the summary. Click <strong>Commit to docs/first-note</strong>. Look in <strong>History</strong>: the commit is local so far.</li>
+<li><strong>Share the branch.</strong> Click <strong>Publish branch</strong> the first time, or <strong>Push origin</strong> for later commits. On GitHub, select your branch to find the sentence; the default branch still looks the same.</li>
+<li><strong>Open a pull request (PR).</strong> Choose <strong>Preview Pull Request</strong> or <strong>Create Pull Request</strong> in Desktop. In the browser, check <strong>base</strong> = your default branch and <strong>compare</strong> = <code>docs/first-note</code>. Describe the change, create the PR, and inspect <strong>Files changed</strong>.</li>
+<li><strong>Finish the loop.</strong> If you can merge in this sandbox and its review requirements are met, merge the PR, then delete the merged topic branch on GitHub. Otherwise leave it for the reviewer. After merge, switch Desktop back to the default branch, fetch and pull.</li>
+</ol>
+<details>
+<summary>Practice again with a SAS file</summary>
+<p>On a fresh branch, create <code>analysis/hello-sas.sas</code> containing only <code>%put Hello from the sandbox;</code>. Repeat the loop with <code>feat: add SAS greeting</code>. You can practice tracking the file without installing SAS.</p>
+</details>
+</div>
+<section class="outcome">
+<h2>Expected outcome</h2>
+<p>History shows your commit and the PR shows only the intended change. After a merge and pull, your local default branch contains the sentence.</p>
+</section>
+<nav class="pager" aria-label="Continue learning"><a href="setup.html">← Previous task</a><a class="button" href="project.html">Start a project →</a>
+</nav>
+</article>
+</main>
+<footer>
+<div class="wrap foot"><span>Hitchhiker’s Guide to GitHub</span><a href="#main">Back to content ↑</a>
+</div>
+</footer>
+</body></html>
