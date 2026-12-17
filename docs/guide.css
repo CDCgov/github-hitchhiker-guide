@@ -741,3 +741,44 @@ summary {
 .start-links a:not(.button) { color: #edf4df; padding-block: .5rem; }
 .screen-action { padding: .85rem 1rem; border-bottom: 1px solid var(--line); }
 .screen-action a { display: inline-block; }
+
+.readme-example {
+  margin-block: 1rem;
+  padding: clamp(.85rem, 3vw, 1.35rem);
+  border: 1px solid var(--line);
+  border-radius: .45rem;
+  background: #f0f4eb;
+}
+
+.readme-example h3 {
+  font-size: 1.15rem;
+  letter-spacing: normal;
+}
+
+.body .readme-example dl {
+  margin: .9rem 0 0;
+}
+
+.readme-example dt {
+  border-top: 1px solid var(--line);
+  padding-top: .65rem;
+  color: var(--green);
+  font-weight: 700;
+}
+
+.readme-example dd {
+  margin: .2rem 0 .65rem;
+  max-width: 65ch;
+}
+
+.readme-example dd:last-child {
+  margin-bottom: 0;
+}
+
+.body .readme-example dd p {
+  margin: 0;
+}
+
+.body .readme-example dd p + p {
+  margin-top: .7rem;
+}
